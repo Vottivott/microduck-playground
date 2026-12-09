@@ -135,6 +135,9 @@ if the post already sits firmly on its pegs (step 2), or the arm in the carriage
 
 ### What to buy
 
+**We recommend the [buyer's guide](https://microduckplayground.com/microdock/#to-buy) on microduckplayground.com:**
+it lists the shops for your country, with prices. The table below has the exact parts the dock was designed around.
+
 | | Part | What we use | Where | Price |
 |---|---|---|---|---|
 | <img src="media/parts/magnetic-adapter.png" height="110" alt="Auravale's magnetic adapters and tips"> | **Magnetic USB-C adapter**, 2-pack: 24-pin, passing CC, so chargers switch on. The adapter goes in the hood, the tip in Microduck. | Auravale 240 W, 2-pack | Amazon [DE](https://www.amazon.de/dp/B0GWQ71YND) · [FR](https://www.amazon.fr/dp/B0GWQ71YND) · [IT](https://www.amazon.it/dp/B0GWQ71YND) · [ES](https://www.amazon.es/dp/B0GWQ71YND) | about €9–13 |
