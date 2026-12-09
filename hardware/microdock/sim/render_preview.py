@@ -4,7 +4,7 @@ Replays a run saved by docking.py --save, with the printable parts as the dock's
 the charging cable, which leaves the hood and runs along the floor out of the picture.
 
   export MICRODUCK_RL_DIR=/path/to/microduck_rl
-  MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock/sim/render_preview.py run.pkl preview.mp4
+  MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock/sim/render_preview.py run.pkl preview.mp4
 writes preview.mp4 (every simulation step, 50 fps, 1080 x 1080) and preview.gif (320 px, every 8th step at 125 ms,
 ending 1.5 s after docking, or with --gif_to end at the end of the run). MUJOCO_GL=osmesa renders without a GPU.
 """

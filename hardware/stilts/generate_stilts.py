@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = [
 #   "fast-simplification>=0.1.12",
-#   "manifold3d>=3.2",
+#   "manifold3d>=3.2,<4",
 #   "matplotlib>=3.9",
 #   "mujoco>=3.3",
 #   "numpy>=2.0",

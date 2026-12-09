@@ -8,7 +8,7 @@ panel angled about 3 degrees in plan (they meet in a shallow ridge at the seam),
 reference is smoothed and filled biharmonically across the opening, so the fill matches the surrounding surface's
 height and slope with no crease.
 
-  uv run --with manifold3d --with trimesh python hardware/microdock/sim/back_patch.py OUT.obj   (needs MICRODUCK_RL_DIR)
+  uv run --with "manifold3d<4" --with trimesh python hardware/microdock/sim/back_patch.py OUT.obj   (needs MICRODUCK_RL_DIR)
 The mesh sits 0.05 mm proud of the official shells, so it draws over the old back without editing the robot's meshes.
 """
 import os, sys
