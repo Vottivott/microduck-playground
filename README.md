@@ -48,6 +48,7 @@ full-video link—to open the complete video.
         <a href="hardware/microdock-v3/README.md">Hardware and simulation</a> ·
         <a href="hardware/microdock-v3/media/microdock_v3_assembly.pdf">Assembly manual</a> ·
         <a href="hardware/microdock-v3/README.md#what-to-buy">What to buy</a> ·
+        <a href="https://microduckplayground.com/microdock/#to-buy">Buyer's guide</a> ·
         <a href="hardware/microdock-v3/print/microdock_v3_P1S.3mf">Bambu P1S project (7 plates)</a>
       </td>
     </tr>
