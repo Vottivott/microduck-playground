@@ -184,10 +184,10 @@ uv run python hardware/microdock-v2/sim/undocking_seated.py --seeds 41,42,43 --n
 uv run python hardware/microdock-v2/sim/docking_seated.py --n 1 --seed 0 --noise 0 --start 450,15,178 --hold 4 \
     --rest limp --doze_pause 0.1 --handover_s 0 --sit_until_still --save run.pkl
 uv run python hardware/microdock-v2/sim/undocking_seated.py --continue run.pkl --save full.pkl
-MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock/sim/render_preview.py full.pkl preview.mp4 --end 0.06,0.0,0.085,0.62 --gif_to end
+MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock/sim/render_preview.py full.pkl preview.mp4 --end 0.06,0.0,0.085,0.62 --gif_to end
 # the gallery, from a docked run
 uv run python hardware/microdock-v2/sim/docking_seated.py --n 1 --seed 0 --noise 0 --start 450,15,178 --hold 4 --save docked.pkl
-MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock/sim/render_gallery.py docked.pkl hardware/microdock-v2/renders
+MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock/sim/render_gallery.py docked.pkl hardware/microdock-v2/renders
 ```
 
 ## Files

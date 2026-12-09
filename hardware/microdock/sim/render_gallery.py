@@ -2,7 +2,7 @@
 parts pulled apart, and Microduck docked (the last frame of a run saved by docking.py --save).
 
   export MICRODUCK_RL_DIR=/path/to/microduck_rl
-  MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock/sim/render_gallery.py run.pkl hardware/microdock/renders
+  MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock/sim/render_gallery.py run.pkl hardware/microdock/renders
 """
 import os, pickle, sys
 import numpy as np

@@ -4,7 +4,7 @@ square. Replays a run saved by swing_trials.py --save (docking, the rest, undock
 the printable parts as the dock's visuals (egg_visuals.py), the back of recent units and the charging cable.
 
   export MICRODUCK_RL_DIR=/path/to/microduck_rl
-  MUJOCO_GL=egl uv run --with manifold3d --with trimesh python hardware/microdock-v3/sim/render_preview.py run.pkl preview.mp4
+  MUJOCO_GL=egl uv run --with "manifold3d<4" --with trimesh python hardware/microdock-v3/sim/render_preview.py run.pkl preview.mp4
 writes preview.mp4 (every simulation step, 50 fps, 1080 x 1080) and preview.gif (320 px, every 8th step at 125 ms).
 MUJOCO_GL=osmesa renders without a GPU.
 """

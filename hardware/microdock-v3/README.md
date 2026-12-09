@@ -193,8 +193,8 @@ uv run python hardware/microdock-v3/sim/swing_trials.py --design flex $C $TILT $
 uv run python hardware/microdock-v3/sim/swing_trials.py --design flex $C $TILT $GB --cable_k 10 --cable_pre 0.4 --seeds $SEEDS --n 10 --out stiff.json
 # the showcased run (seed 41's first trial), the preview video and the gallery
 uv run python hardware/microdock-v3/sim/swing_trials.py --design flex $C $TILT $GB --seeds 41 --n 1 --save run.pkl
-MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock-v3/sim/render_preview.py run.pkl preview.mp4
-MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock-v3/sim/render_gallery.py run.pkl hardware/microdock-v3/renders
+MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock-v3/sim/render_preview.py run.pkl preview.mp4
+MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock-v3/sim/render_gallery.py run.pkl hardware/microdock-v3/renders
 ```
 
 ## Files

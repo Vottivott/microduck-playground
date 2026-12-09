@@ -2,7 +2,7 @@ numpy
 scipy
 trimesh
 shapely
-manifold3d
+manifold3d<4
 mujoco
 networkx
 python-fcl

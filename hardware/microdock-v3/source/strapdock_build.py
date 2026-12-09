@@ -1,7 +1,7 @@
 # /// script
 # requires-python = ">=3.11"
 # dependencies = [
-#   "manifold3d>=3.2",
+#   "manifold3d>=3.2,<4",
 #   "numpy>=2.0",
 #   "pillow>=10",
 #   "scipy>=1.10",
