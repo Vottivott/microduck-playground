@@ -183,8 +183,8 @@ uv run python hardware/microdock/sim/docking.py --seeds 41,42,43 --n 10 --stop_g
 
 # the showcased run, then the preview video and the gallery from it
 uv run python hardware/microdock/sim/docking.py --n 1 --seed 0 --stop_gap 0 --noise 0 --start 450,15,178 --hold 4 --save run.pkl
-MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock/sim/render_preview.py run.pkl hardware/microdock/media/preview.mp4
-MUJOCO_GL=egl uv run --with manifold3d python hardware/microdock/sim/render_gallery.py run.pkl hardware/microdock/renders
+MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock/sim/render_preview.py run.pkl hardware/microdock/media/preview.mp4
+MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock/sim/render_gallery.py run.pkl hardware/microdock/renders
 ```
 
 - The simulation writes its scene file (`scene_microdock.xml`) into the robot model's directory of that checkout,

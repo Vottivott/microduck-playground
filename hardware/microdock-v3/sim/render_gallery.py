@@ -3,7 +3,7 @@ printed parts pulled apart, and Microduck docked (the middle of the docked rest 
 --save).
 
   export MICRODUCK_RL_DIR=/path/to/microduck_rl
-  MUJOCO_GL=egl uv run --with manifold3d --with trimesh python hardware/microdock-v3/sim/render_gallery.py run.pkl hardware/microdock-v3/renders
+  MUJOCO_GL=egl uv run --with "manifold3d<4" --with trimesh python hardware/microdock-v3/sim/render_gallery.py run.pkl hardware/microdock-v3/renders
 """
 import importlib.util, os, pickle, sys
 import numpy as np
