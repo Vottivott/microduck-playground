@@ -25,8 +25,9 @@ cable's plug. The printed parts, a ready Bambu Studio project and what to buy ar
 1. It walks up to the dock's AprilTag, turns around and sits, as with the MicroDock v2.
 2. It **scoots backward on its seat** (v2's docking policy) until the magnetic tip in its USB-C port meets the adapter
    in the dock's floating hood, and stops when USB power appears.
-3. When it is charged, v2's undocking policy scoots it out against the magnet. The official sit policy stands it up and
-   the official walk takes it away.
+3. When it is charged, the undocking policy
+   [microduck-undock](https://huggingface.co/HannesVonEssen/microduck-undock) scoots it out against the magnet. The
+   official sit policy stands it up and the official walk takes it away.
 
 **What's new: the dock.** On the MicroDock and v2 the hood slides on two pegs through a window in the board. Here it
 rides on a spring stage, printed in PLA and hidden between the egg's front plate and its domed back:
@@ -42,9 +43,10 @@ rides on a spring stage, printed in PLA and hidden between the egg's front plate
 
 [![Microduck turning around, sitting down and scooting back into the egg dock until the magnetic tip in its USB-C port meets the adapter in the floating hood, then scooting out, standing up and walking off, in simulation](media/preview.gif)](media/preview.mp4)
 
-**Status:** printed, assembled and tried by hand; the docking and undocking moves run in simulation only.
-- **The policies:** v2's scoot policies, unchanged ([`../microdock-v2/policy`](../microdock-v2/policy)). They have not
-  run on a robot yet.
+**Status:** printed, assembled and tried by hand; the docking and undocking moves run in simulation.
+- **The policies:** v2's docking scoot, unchanged ([`../microdock-v2/policy`](../microdock-v2/policy)), and for undocking
+  [microduck-undock](https://huggingface.co/HannesVonEssen/microduck-undock), trained in this dock's own hood. It got a
+  community member's Microduck off a printed v3 dock.
 - **The behaviour around them** is scripted in the simulation, as for v2: tag detection, the turn and the sit, stopping
   on USB power, leaving when charged.
 
@@ -79,9 +81,14 @@ docks, and undocking pulls it forward onto its front stop. The clips keep it fro
 
 ## How undocking works
 
-As on v2: the undocking policy scoots forward against the magnet, breaks free about 1.3 s in, the official sit
-policy stands the duck up clear of the hood and the official walk takes it off. The stage springs the hood back to the
-middle and down onto its stop.
+The undocking policy, [microduck-undock](https://huggingface.co/HannesVonEssen/microduck-undock), scoots forward
+against the magnet for 4 s. It pitches its head, rocks back and twists the tip out of the connector, usually within a
+fraction of a second. After a 1.5 s pause on the seat, the official sit policy stands the duck up clear of the hood and
+the official walk takes it off. The stage springs the hood back to the middle and down onto its stop.
+
+```
+sudo robotctl policy add undock HannesVonEssen/microduck-undock --command 0.05,0,0
+```
 
 ## Simulation result
 
