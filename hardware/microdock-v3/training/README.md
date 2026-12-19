@@ -83,15 +83,15 @@ Each stage can start from the previous stage's checkpoint of your own run instea
 
 ## How it was trained
 
-Three fine-tunes, each with 4096 environments on one A40 at about 17 iterations a minute. Each checkpoint was picked
-with the CPU simulation (`eval_check.sh`, below).
+Three fine-tunes, each with 4096 environments on one A40, 3.5 to 6 s an iteration. Each checkpoint was picked with the
+CPU simulation (`eval_check.sh`, below).
 
 1. **Version 1:** 1500 iterations from the released `scoot_undock` (its iteration 1100), in the hood. The magnet grew
    from 2-4 N to 2-8 N by iteration 1700. An L1 cost on the turn-rate error (`MICRODUCK_BW_YAW_L1=1.0`) kept the
    heading. Version 1 is iteration 2300.
 2. **Stage 2:** from version 1, the magnet grew to 2-16 N by iteration 3000, and half the episodes ran with the
-   current limit. That run went on to 3499; the next stage started from its iteration 3000. Stage 2 still left 59 docked
-   states stuck at 12-18 N and under the current limit: the fully seated ones.
+   current limit. That run went on to 3499; the next stage started from its iteration 3000. Under the current limit
+   at 12-18 N, stage 2 still left 59 docked states stuck: all 58 fully seated ones, and one more.
 3. **Version 2:** from stage 2's iteration 3000, 1000 iterations with 80 % of the docked starts fully seated, the
    magnet at 4-12 N (4-14 N from iteration 3150 and 4-16 N from 3300), the current limit in half the episodes, and the
    action-rate cost doubled. Version 2 is its last iteration, 3999.
