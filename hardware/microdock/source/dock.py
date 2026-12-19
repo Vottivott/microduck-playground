@@ -12,6 +12,9 @@ z = 0. The hood frame equals the duck's trunk_base frame when docked at the nomi
 import os
 from dataclasses import dataclass
 import numpy as np
+# The duck's model, from the RL repo's robot folder. velstand was trained with gear backlash in the joints
+# (robot_groundcontact_backlash.xml); without it, it barely steps for small commands.
+ROBOT_XML = os.environ.get("MICRODOCK_ROBOT_XML", "robot_groundcontact.xml")
 
 
 @dataclass
@@ -179,7 +182,7 @@ def build_scene(p: Params, robot_dir, scene_path=None):
     hood.append(f'<geom name="hood_adapter" type="mesh" mesh="hood_adapter" rgba="0.15 0.17 0.25 1" contype="5" conaffinity="5" solref="0.004 1" friction="0.3 0.005 0.0001"/>')
     hood.append(f'<site name="adapter_face" pos="{p.adapter_face_x/1e3:.5f} 0 {p.adapter_z/1e3:.5f}" size="0.001"/>')
     xml = f'''<mujoco model="microdock">
-  <include file="robot_groundcontact.xml"/>
+  <include file="{ROBOT_XML}"/>
   <visual><headlight diffuse="0.5 0.5 0.5" ambient="0.38 0.38 0.38" specular="0.05 0.05 0.05"/><global offwidth="1280" offheight="720"/></visual>
   <asset>
     <texture type="2d" name="floor" builtin="checker" rgb1="0.80 0.78 0.74" rgb2="0.74 0.72 0.68" width="512" height="512"/>

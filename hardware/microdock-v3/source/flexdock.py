@@ -55,6 +55,10 @@ class FlexDock(ss.Straps):
                                     # (the right-angle head's axis at the left wall)
     catch_lift: float = 0.0         # the adapter catch's hooks raised this far (cad.catch_geometry): a preload
     pocket_top: float = 0.15        # the adapter pocket's roof over the adapter (cad.hood)
+    guide_angle: float = 45.0       # the lead-in's flare, deg from the axis
+    cup: tuple = ()                 # a cup the tip goes into before it meets the face (the v3 pair: the tip sinks 1.71 mm
+                                    # into the adapter's socket): inside w, h, depth, its mouth's 45 deg chamfer (mm); () = a
+                                    # flat face
 
     @property
     def adapter_face_x(self): return self.tip_face_x + self.face_offset
@@ -87,6 +91,7 @@ def build_scene(p, robot_dir, scene_path=None):
     else: spec.delete(next(j for j in spec.joints if j.name == "hood_x"))      # rigid toward the board and out
     setj("hood_y", p.k_y, (-p.y_travel, p.y_travel))
     setj("hood_z", p.k_z, (0.0, p.z_travel))
+    if len(p.cup) == 4: add_cup(spec, p)
     if len(p.guide) >= 5: add_guide(spec, p)
     per = dict(hood_rx=p.k_rx, hood_ry=p.k_ry, hood_rz=p.k_rz)
     piv = (np.asarray(p.rot_pivot, float) - p.hood_home())/1e3 if len(p.rot_pivot) == 3 else None
@@ -123,7 +128,8 @@ def add_guide(spec, p):
     top: no bottom lip), boxes only the magnetic tip (contype 4) touches. Flat walls at the stadium's extremes."""
     import mujoco
     w, h, gap, nd, fl = p.guide[:5]; xf, zc = p.adapter_face_x, p.adapter_z; hw, hh, t = w/2, h/2, 1.5
-    x0 = xf + gap; x1 = x0 + nd; xm = x1 + fl; L = fl*math.sqrt(2)
+    th = math.radians(p.guide_angle); rf = fl*math.tan(th)                  # fl: the flare's depth; rf: its reach
+    x0 = xf + gap; x1 = x0 + nd; xm = x1 + fl; L = fl/math.cos(th)
     hb = next(b for b in spec.bodies if b.name == "hood")
     def box(name, c, half, ax=None, ang=0.0):
         g = hb.add_geom(name=name, type=mujoco.mjtGeom.mjGEOM_BOX, size=np.array(half)/1e3, pos=np.array(c)/1e3, rgba=[0.9, 0.9, 0.9, 1])
@@ -135,11 +141,34 @@ def add_guide(spec, p):
     for s_ in (-1, 1):
         if s_ > 0: box(f"guide_n_z{s_}", (xc, 0, zc + s_*(hh + t/2)), (nd/2, hw + t, t/2))   # no bottom lip
         box(f"guide_n_y{s_}", (xc, s_*(hw + t/2), zc - dn/2), (nd/2, t/2, hh + dn/2))
-        # flare walls: the inner face runs from (x1, edge) to (xm, edge + fl); a box of thickness t behind it
-        cz = np.array([(x1 + xm)/2, hh + fl/2]) + np.array([-t/2/math.sqrt(2), t/2/math.sqrt(2)])   # mid-face, out by t/2
-        if s_ > 0: box(f"guide_f_z{s_}", (cz[0], 0, zc + s_*cz[1]), (L/2, hw + fl + t, t/2), (0, 1, 0), -s_*math.pi/4)
-        cy = np.array([(x1 + xm)/2, hw + fl/2]) + np.array([-t/2/math.sqrt(2), t/2/math.sqrt(2)])
-        box(f"guide_f_y{s_}", (cy[0], s_*cy[1], zc), (L/2, t/2, hh + fl + t), (0, 0, 1), s_*math.pi/4)
+        # flare walls: the inner face runs from (x1, edge) to (xm, edge + rf); a box of thickness t behind it
+        n_ = np.array([-math.sin(th), math.cos(th)])*t/2                   # out from the face by t/2
+        cz = np.array([(x1 + xm)/2, hh + rf/2]) + n_                       # mid-face
+        if s_ > 0: box(f"guide_f_z{s_}", (cz[0], 0, zc + s_*cz[1]), (L/2, hw + rf + t, t/2), (0, 1, 0), -s_*th)
+        cy = np.array([(x1 + xm)/2, hw + rf/2]) + n_
+        box(f"guide_f_y{s_}", (cy[0], s_*cy[1], zc), (L/2, t/2, hh + rf + t), (0, 0, 1), s_*th)
+
+
+def add_cup(spec, p):
+    """The cup round the face (p.cup: inside w, h, depth, mouth chamfer): four walls from the face out to `depth`, their
+    mouths chamfered 45 deg; boxes only the tip (contype 4) touches, hard as the guide's."""
+    import mujoco
+    w, h, d, c = p.cup; xf, zc = p.adapter_face_x, p.adapter_z; hw, hh, t = w/2, h/2, 1.5
+    hb = next(b for b in spec.bodies if b.name == "hood")
+    def box(name, pos, half, ax=None, ang=0.0):
+        g = hb.add_geom(name=name, type=mujoco.mjtGeom.mjGEOM_BOX, size=np.array(half)/1e3, pos=np.array(pos)/1e3, rgba=[0.2, 0.2, 0.22, 1])
+        if ax is not None:
+            q = np.zeros(4); mujoco.mju_axisAngle2Quat(q, np.array(ax, float), ang); g.quat = q
+        g.contype = 4; g.conaffinity = 4; g.friction = [0.3, 0.005, 0.0001]; g.mass = 0.0
+        g.priority = 1; g.solref = [0.01, 1.0]; g.solimp = [0.95, 0.99, 0.0005, 0.5, 2.0]
+    xw = (xf + xf + d - c)/2; L = c*math.sqrt(2); n_ = np.array([-1.0, 1.0])*t/2/math.sqrt(2)
+    for s_ in (-1, 1):
+        box(f"cup_z{s_}", (xw, 0, zc + s_*(hh + t/2)), ((d - c)/2, hw + t, t/2))
+        cz = np.array([xf + d - c/2, hh + c/2]) + n_
+        box(f"cup_cz{s_}", (cz[0], 0, zc + s_*cz[1]), (L/2, hw + c + t, t/2), (0, 1, 0), -s_*math.pi/4)
+        box(f"cup_y{s_}", (xw, s_*(hw + t/2), zc), ((d - c)/2, t/2, hh + t))
+        cy = np.array([xf + d - c/2, hw + c/2]) + n_
+        box(f"cup_cy{s_}", (cy[0], s_*cy[1], zc), (L/2, t/2, hh + c + t), (0, 0, 1), s_*math.pi/4)
 
 
 # ------------------------------------------------------------------------------------------------ CAD (world mm)

@@ -1,0 +1,4 @@
+nb_t1|--routine_params robot --runtime all --routine_set approach_tries=1
+nb_t3|--routine_params robot --runtime all
+nb_t1_wide|--routine_params robot --runtime all --routine_set approach_tries=1 --wide_starts
+nb_t3_wide|--routine_params robot --runtime all --wide_starts

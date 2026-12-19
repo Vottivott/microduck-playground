@@ -1,0 +1,2 @@
+bl_t1_wide|--routine_params robot --runtime all --routine_set approach_tries=1,yaim=30.0 --wide_starts
+bl_t3_wide|--routine_params robot --runtime all --routine_set yaim=30.0 --wide_starts

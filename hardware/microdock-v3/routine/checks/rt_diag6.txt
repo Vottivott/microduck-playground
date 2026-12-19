@@ -1,0 +1,8 @@
+live_ccw_la100_y0|--routine_set '{"turn_dir":1,"yaim":0,"lookahead":100}'
+live_ccw_la100_y10|--routine_set '{"turn_dir":1,"yaim":10,"lookahead":100}'
+live_ccw_la100_y20|--routine_set '{"turn_dir":1,"yaim":20,"lookahead":100}'
+live_ccw_la100_y30|--routine_set '{"turn_dir":1,"yaim":30,"lookahead":100}'
+all_ccw_la100_y0|--runtime all --routine_set '{"turn_dir":1,"yaim":0,"lookahead":100}'
+all_ccw_la100_y20|--runtime all --routine_set '{"turn_dir":1,"yaim":20,"lookahead":100}'
+all_ccw_la100_ym10|--runtime all --routine_set '{"turn_dir":1,"yaim":-10,"lookahead":100}'
+all_ccw_la100_y30|--runtime all --routine_set '{"turn_dir":1,"yaim":30,"lookahead":100}'

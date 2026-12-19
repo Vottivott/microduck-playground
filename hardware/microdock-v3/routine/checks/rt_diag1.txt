@@ -1,0 +1,9 @@
+live|
+all|--runtime all
+backin|--runtime backin
+all_nowin|--runtime all --runtime_cfg '{"window":0}'
+all_nolp|--runtime all --runtime_cfg '{"legs_lp":1.0,"head_lp":1.0}'
+all_walk1|--runtime all --runtime_cfg '{"walk_scale":1.0}'
+all_novolt|--runtime all --runtime_cfg '{"volts":7.4}'
+all_sitmin|--runtime all --runtime_cfg '{"sit_min_s":0.6}'
+all_onlylp|--runtime all --runtime_cfg '{"window":0,"walk_scale":1.0,"volts":7.4,"sit_min_s":0.6}'

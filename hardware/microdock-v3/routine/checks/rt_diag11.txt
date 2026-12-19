@@ -1,0 +1,1 @@
+nb_t3_wide|--routine_params robot --runtime all --wide_starts

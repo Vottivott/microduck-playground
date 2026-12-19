@@ -46,9 +46,10 @@ rides on a spring stage, printed in PLA and hidden between the egg's front plate
 **Status:** printed, assembled and tried by hand; the docking and undocking moves run in simulation.
 - **The policies:** v2's docking scoot, unchanged ([`../microdock-v2/policy`](../microdock-v2/policy)), and for undocking
   [microduck-undock](https://huggingface.co/HannesVonEssen/microduck-undock), trained in this dock's own hood. It got a
-  community member's Microduck off a printed v3 dock.
+  community member's Microduck off a printed v3 dock. How it was trained: [`training/`](training).
 - **The behaviour around them** is scripted in the simulation, as for v2: tag detection, the turn and the sit, stopping
-  on USB power, leaving when charged.
+  on USB power, leaving when charged. [`routine/`](routine) has the same sequence for a real Microduck, through its
+  runtime; it has not run on one yet.
 
 ## How the hood floats
 
@@ -90,6 +91,9 @@ the official walk takes it off. The stage springs the hood back to the middle an
 sudo robotctl policy add undock HannesVonEssen/microduck-undock --command 0.05,0,0
 ```
 
+[`policy/hood_undock.onnx`](policy/hood_undock.onnx) is the same policy. Its training, and how to train and check it
+again, are in [`training/`](training).
+
 ## Simulation result
 
 - **Policies:** the official `velstand.onnx` (walk) and `alpha_sitstand.onnx` (sit, stand), unmodified, and v2's
@@ -114,7 +118,7 @@ Each trial docks, rests 2 s, scoots out, stands up and walks off
 - **The hood:** it rose 12–15 mm onto the duck's back and floated about 7 mm sideways (median), reaching its side
   stops in 3 of the 180 runs. Toward the egg it moved at most 0.7 mm.
 - **Breaking free:** 1.3 s into the scoot (median; at most 1.7 s).
-- **Standing up:** in 15 of the 180 runs the duck touched the hood as it stood up, at most 12 N. One stiff-cable run
+- **Standing up:** in 16 of the 180 runs the duck touched the hood as it stood up, at most 12 N. One stiff-cable run
   was slow to stand up.
 
 ## Parts and printing
@@ -213,7 +217,14 @@ MUJOCO_GL=egl uv run --with "manifold3d<4" python hardware/microdock-v3/sim/rend
   dock grew from.
 - `source/swing.py`, `strapswing.py`, `flexstrap.py`, `strapdock_build.py`: the experiments on the way, the hood
   hanging on cords, rods and flex straps. The egg dock takes its egg outline, base, scene and plate helpers from them.
-- `sim/swing_trials.py`: the docking and undocking trials (`--design flex`: the egg dock).
+- `sim/swing_trials.py`: the docking and undocking trials (`--design flex`: the egg dock; `--routine`: through
+  `routine/`; `--from_spawn`: from a docked state of the training's).
+- `sim/undock_strategies.py`: undocking schedules for v2's `scoot_undock`. `sim/strategy_env.sh` and
+  `sim/strategy_screen.sh` hold the shared settings and run screens of the simulation.
+- `policy/hood_undock.onnx`: the undocking policy, microduck-undock version 2.
+- `training/`: how it was trained (a patch for microduck_rl, the stages, the dock's data) and its checks in the
+  simulation.
+- `routine/`: dock, rest and undock as code that runs in the simulation and, through the runtime, on a Microduck.
 - `sim/egg_visuals.py`, `sim/render_preview.py`, `sim/render_gallery.py`: the preview and the gallery.
 - `stl/`, `print/`: the parts, and the P1S plates with the project.
 - `results/`, `media/`, `renders/`: the trial results, the preview and the gallery.

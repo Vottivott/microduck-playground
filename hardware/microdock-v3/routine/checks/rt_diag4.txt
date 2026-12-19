@@ -1,0 +1,4 @@
+live_cw_al|--routine_set '{"turn_dir":-1,"align_mm":3}'
+all_cw_al|--runtime all --routine_set '{"turn_dir":-1,"align_mm":3}'
+all_ccw_al|--runtime all --routine_set '{"turn_dir":1,"align_mm":3}'
+all_cw_al8|--runtime all --routine_set '{"turn_dir":-1,"align_mm":3,"align_vmin":0.12}'

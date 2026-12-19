@@ -16,8 +16,17 @@ control step).
   uv run python hardware/microdock-v3/sim/swing_trials.py --design flex $C $TILT $GB --seeds 41,42,43,44,45,46,47,48,49 --n 10 --out egg.json
   uv run python hardware/microdock-v3/sim/swing_trials.py --design flex $C $TILT $GB --cable_k 10 --cable_pre 0.4 --seeds 41,42,43,44,45,46,47,48,49 --n 10 --out stiff.json
 """
-import argparse, json, math, os, sys
+import argparse, contextlib, io, json, math, os, sys
 import numpy as np, mujoco, onnxruntime as ort
+if os.environ.get("MICRODUCK_ORT_THREADS"):            # many trials side by side: each policy on this many threads, no spinning
+    _ort_session = ort.InferenceSession
+    def _few_threads(path, sess_options=None, **kw):
+        if sess_options is None:
+            sess_options = ort.SessionOptions(); n = int(os.environ["MICRODUCK_ORT_THREADS"])
+            sess_options.intra_op_num_threads = n; sess_options.inter_op_num_threads = n
+            sess_options.add_session_config_entry("session.intra_op.allow_spinning", "0")
+        return _ort_session(path, sess_options, **kw)
+    ort.InferenceSession = _few_threads
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(os.path.dirname(HERE), "source"))
 # MicroDock v3 builds on the v2 (seated docking) and v1 (dock, CAD, plates) modules beside it
 _HW = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -41,6 +50,37 @@ def _modify_robot_tip(spec, p):                   # the tip as it is (front part
 dk.modify_robot = _modify_robot_tip
 P = [None]
 _magnet = dk.magnet
+MAGR = dict(d50=0.6, cut=6.0)
+
+
+def real_magnet(model, data):
+    """The magnets as small neodymium ones pull (--mag_model real): F0 = dk.MAG_F at contact, falling off with the gap,
+    halved at `d50` (F0/(1 + g/a)^2), shared among four points on the tip's face (its corners, 1.5 mm in from the sides
+    and 1.2 from top and bottom), each by its own gap: a tilted tip is held harder where it's closer, so it peels off
+    an edge more easily than it pulls straight off; nothing past `cut` mm. The centring (dock.magnet's) scaled with
+    F0/4 and fading with the centre's gap."""
+    data.qfrc_applied[:] = 0
+    a = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_SITE, "adapter_face"); t = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_SITE, "tip_face")
+    R = data.site_xmat[a].reshape(3, 3); Rt = data.site_xmat[t].reshape(3, 3); pa = data.site_xpos[a]
+    e = R.T @ (data.site_xpos[t] - pa)*1000
+    if not (-4.0 < e[0] < MAGR["cut"] and abs(e[1]) < dk.MAG_LAT + 2.0 and abs(e[2]) < dk.MAG_LAT + 2.0): return False
+    p = P[0]; tf = getattr(p, "tip_front", ())                                  # the magnet's face: the tip's front part
+    w, h = (tf[0], tf[1]) if len(tf) == 3 else (getattr(p, "tip_w", 11.2), getattr(p, "tip_h", 6.8))
+    A = MAGR["d50"]/(math.sqrt(2.0) - 1.0); F0 = dk.MAG_F; tb = model.site_bodyid[t]; hb = model.site_bodyid[a]
+    decay = lambda g: 0.0 if g > MAGR["cut"] else 1.0/(1.0 + max(g, 0.0)/A)**2
+    for oy, oz in ((sy*(w/2 - 1.5), sz*(h/2 - 1.2)) for sy in (-1, 1) for sz in (-1, 1)):
+        pw = data.site_xpos[t] + (Rt[:, 1]*oy + Rt[:, 2]*oz)/1000
+        g = float((R.T @ (pw - pa))[0]*1000)
+        F = R @ np.array([-F0/4*decay(g), 0.0, 0.0])
+        mujoco.mj_applyFT(model, data, F, np.zeros(3), pw, tb, data.qfrc_applied)
+        mujoco.mj_applyFT(model, data, -F, np.zeros(3), pw, hb, data.qfrc_applied)
+    k = dk.MAG_K*F0/4.0*decay(e[0]); lim = F0/4.0*decay(e[0])
+    Fc = R @ np.array([0.0, np.clip(-k*e[1]/1000, -lim, lim), np.clip(-k*e[2]/1000, -lim, lim)])
+    mujoco.mj_applyFT(model, data, Fc, np.zeros(3), data.site_xpos[t], tb, data.qfrc_applied)
+    mujoco.mj_applyFT(model, data, -Fc, np.zeros(3), pa, hb, data.qfrc_applied)
+    return True
+
+
 def _magnet_and_cable(model, data):
     r = _magnet(model, data)
     if P[0] is not None: swing.cable_force(model, data, P[0])
@@ -54,7 +94,7 @@ def touch_probe(model, data):
     two faces' axes and roll about them (deg). The real adapter's rim needs these small (the simulator's own test,
     dk.connected, doesn't look at them)."""
     e = dk.tip_error(model, data)
-    for key, gap in (("at2mm", 2.0), ("touch", 0.3)):
+    for key, gap in (("at2mm", 2.0), ("touch", 0.3)) + ((("rim", P[0].cup[2] + 0.05),) if P[0] is not None and len(getattr(P[0], "cup", ())) == 4 else ()):
         if key in TOUCH or not (e[0] <= gap and abs(e[1]) < 4.0 and abs(e[2]) < 4.0): continue
         a = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_SITE, "adapter_face"); t = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_SITE, "tip_face")
         Ra, Rt = data.site_xmat[a].reshape(3, 3), data.site_xmat[t].reshape(3, 3)
@@ -170,6 +210,54 @@ def strap_metrics(model, data, p, hb, verts):
     return side, front, short, edge, robot
 
 
+def _kv(t):
+    """JSON, or k=v,k=v (numbers; a:b for a pair), for the options that change settings."""
+    import json
+    if t.lstrip().startswith("{"): return json.loads(t)
+    def num(v):
+        if v == "None": return None
+        try: return float(v) if any(c in v for c in ".e") else int(v)
+        except ValueError: return v
+    return {k: (tuple(num(x) for x in v.split(":")) if ":" in v else num(v)) for k, v in (kv.split("=", 1) for kv in t.split(","))}
+
+
+LAT_RESET = [None]                                           # latency.enable's reset hook (from_spawn clears the delay line)
+SPAWN_START = ["pose"]                                       # --spawn_start
+
+
+def from_spawn(model, data, bc, pol, spec):
+    """Docked straight from a state in a spawn library (an .npz of docked states at rest: root (N, 7), joints with
+    joint_names, hood with hood_names; the undock-hood training's spawns_v3.npz), as the training's docked episodes start:
+    --from_spawn PATH:K. Returns ds.run's dict."""
+    path, k = spec.rsplit(":", 1); k = int(k); S = np.load(path)
+    with contextlib.redirect_stdout(io.StringIO()): dg.reset(model, data, bc, pol, x=0.3, y=0.0, yaw=0.0, z=0.125)
+    j = lambda n: model.jnt_qposadr[mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_JOINT, n)]
+    a0 = j("trunk_base_freejoint"); data.qpos[a0:a0 + 7] = S["root"][k]
+    for n, v in zip(S["joint_names"].tolist(), S["joints"][k]): data.qpos[j(n)] = v
+    for n, v in zip(S["hood_names"].tolist(), S["hood"][k]): data.qpos[j(n)] = v
+    data.qvel[:] = 0.0; mujoco.mj_forward(model, data); bc.reset(data.qpos)
+    jq = [j(n) for n in S["joint_names"].tolist()]
+    q = np.array([data.qpos[i] for i in jq]); pol.set_position_targets(q)
+    assert list(jq) == list(pol.joint_qpos_indices)
+    if SPAWN_START[0] == "pose":                              # robotd's seed_from_pose: the previous action is the offset that
+        pol.last_action[:] = q - pol.default_pose             # would have held this pose, the low-pass starts from it
+        if LAT_RESET[0]: LAT_RESET[0](backfill=True, anchor=q)
+    else:                                                     # cold: "I just commanded home", the first targets unfiltered
+        pol.last_action[:] = 0
+        if LAT_RESET[0]: LAT_RESET[0](backfill=True)          # as mjlab resets its delay line: the first new target fills it
+    if os.environ.get("OBS_DUMP"):                            # the undocking's first observations (the training's fidelity check)
+        f, L = pol.get_observations, []
+        def g():
+            o_ = f(); L.append(np.array(o_, dtype=float).round(4).tolist())
+            if len(L) == 5: json.dump(L, open(os.environ["OBS_DUMP"], "w"))
+            return o_
+        pol.get_observations = g
+    e = dk.tip_error(model, data)
+    return dict(ok=bool(dk.connected(e)), button_contacts=0, err=np.array(e).round(2).tolist(), after_turn=[0.0, 0.0, 0.0], at_stop=[0.0, 0.0, 0.0],
+                after_sit=[round(data.qpos[a0]*1000, 1), round(data.qpos[a0 + 1]*1000, 1), 0.0, round(data.qpos[a0 + 2]*1000, 1)],
+                con_step=0, hood=[0.0, 0.0], trunk_z=round(data.qpos[a0 + 2]*1000, 1), usb_drops=0, log=dict(phase=[], err=[], hood=[]))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--design", choices=["swing", "rods", "straps", "bars", "slider", "flex"], default="swing")
@@ -184,6 +272,8 @@ def main():
     ap.add_argument("--rot_pivot", default="", help="flex: world mm the hood turns about (the stage), e.g. =-12.5,0,120")
     ap.add_argument("--rot_solref", default="", help="flex: the tilt springs as soft equalities: roll,pitch,yaw time constants (s)")
     ap.add_argument("--guide", default="", help="flex: the adapter's lead-in: narrow w,h, gap to the face, narrow depth, flare (mm), e.g. 12.3,6.5,0.9,0.4,1.4")
+    ap.add_argument("--guide_angle", type=float, default=45.0, help="flex: the lead-in's flare, deg from the axis (its depth is --guide's flare)")
+    ap.add_argument("--cup", default="", help="flex: a cup round the face (the adapter's socket): inside w,h, depth, mouth chamfer (mm), e.g. 11.3,6.9,1.71,0.3 (the v3 pair)")
     ap.add_argument("--tip", default="", help="flex: the magnetic tip as it is: out of the shell, front part w,h,length, base w,h (mm), e.g. 3.2,11.2,6.8,1.65,11.85,7.6")
     ap.add_argument("--face_offset", type=float, default=None, help="flex: the adapter's face from the docked tip's face (mm, +: toward the duck; default -0.1)")
     ap.add_argument("--plug_len", type=float, default=0.0, help="flex: the adapter's length (mm; 0: dock.Params' 14)")
@@ -199,6 +289,23 @@ def main():
     ap.add_argument("--cable_pre", type=float, default=0.1, help="the cable's preload (N), in a random direction across the board")
     ap.add_argument("--out_mm", type=float, default=70.0, help="how far out the duck scoots before it stands up (mm)")
     ap.add_argument("--mag", type=float, default=4.0); ap.add_argument("--seeds", default="41"); ap.add_argument("--n", type=int, default=10)
+    ap.add_argument("--mag_model", choices=["legacy", "real"], default="legacy",
+                    help="the magnets: dock.magnet's (full pull to 1 mm, a quarter at 4 mm; one point) or real_magnet's (--mag at contact, halved at --mag_d50, at the tip's four corners)")
+    ap.add_argument("--mag_d50", type=float, default=0.6, help="--mag_model real: the gap where the pull is half (mm)")
+    ap.add_argument("--undock", default=argparse.SUPPRESS, help="the undocking policy (ONNX; default: microdock-v2's scoot_undock.onnx)")
+    ap.add_argument("--seat_mu", type=float, default=None, help="seat friction (default: undocking_seated's 0.45; the scoot policies trained with 0.25-0.7)")
+    ap.add_argument("--lag", default="", help="the scoot policies' servo delay, physics steps lo,hi (hi excluded; default the training's 3,7)")
+    ap.add_argument("--vin", type=float, default=7.6, help="the battery voltage the servos run on (V)")
+    ap.add_argument("--runtime", choices=["undock", "backin", "all"], default=None, help="with --routine: as Microduck's runtime runs it (skills in fixed-command windows with the head zeroed, its target low-pass and voltage scaling, its sit and rise timing), from the undocking / the back-in / the start on")
+    ap.add_argument("--runtime_cfg", default="", help="with --runtime: the runtime's rules changed, as JSON or k=v,k=v, e.g. legs_lp=1.0,gap=4 (latency.RUNTIME's keys, and sim_robot.RUNTIME's: window, gap, sit_min_s, stand_s)")
+    ap.add_argument("--dock_only", action="store_true", help="dock only, no undocking")
+    ap.add_argument("--from_spawn", default="", help="PATH:K: start docked from state K of a spawn library (the training's) instead of docking")
+    ap.add_argument("--spawn_start", default="pose", choices=("pose", "cold"), help="--from_spawn: the policy's previous action seeded from the pose (robotd's seed_from_pose) or zero")
+    ap.add_argument("--wide_starts", action="store_true", help="starts 330-530 mm out, up to 80 mm off the axis, turned up to 24 deg")
+    ap.add_argument("--routine_params", choices=["legacy", "robot"], default="legacy", help="with --routine: the routine's settings as the older trials docked (docking_seated's), or as the robot runs it (routine.Params)")
+    ap.add_argument("--routine_set", default="", help="with --routine: the routine's settings changed (routine.Params), as JSON or k=v,k=v, e.g. turn_dir=-1,yaim=10.0")
+    ap.add_argument("--routine", action="store_true", help="dock and undock through ../routine (routine.py on sim_robot.py): the same results, from the code the robot will run")
+    ap.add_argument("--strategy", default="", help="what the undocking policy is told while it scoots out (undock_strategies.py), e.g. neck=-0.3,vx=0.08 (default: undocking_seated's)")
     ap.add_argument("--out", default=""); ap.add_argument("--save", default="", help="pickle the first trial's qpos at 50 Hz (docking and undocking)")
     ap.add_argument("--save_t", type=int, default=0, help="--save records this trial of the first seed instead")
     ap.add_argument("--chains", action="store_true", help="straps: each strap as its chain of joints with their limits (else a tendon)")
@@ -209,6 +316,25 @@ def main():
     ap.add_argument("--trace", default="", help="write each control step's hood-duck contacts and hood pose (JSON lines)")
     a = ap.parse_args()
     dk.MAG_F = a.mag; res = []; TR = []; REC = []
+    if a.mag_model == "real": MAGR["d50"] = a.mag_d50; globals()["_magnet"] = real_magnet
+    if a.strategy:
+        import undock_strategies; us.undock = undock_strategies.make_undock(us, a.strategy)
+    if a.routine:
+        sys.path.insert(0, os.path.join(os.path.dirname(HERE), "routine")); import sim_robot
+        cfg = dict(volts=a.vin)
+        if a.runtime_cfg:
+            o = _kv(a.runtime_cfg)
+            for k in ("window", "gap", "sit_min_s", "stand_s", "connect_delay"):
+                if k in o: sim_robot.RUNTIME[k] = o.pop(k)
+            cfg.update(o)
+        rb = a.routine_params == "robot"
+        ds.run = sim_robot.make_run(ds, us, runtime=a.runtime, rt_cfg=cfg, robot_params=rb)
+        us.undock = sim_robot.make_undock(us, a.strategy, runtime=a.runtime, rt_cfg=cfg, robot_params=rb)
+    if a.routine_set:
+        sim_robot.OVERRIDES.update(_kv(a.routine_set))
+    if a.seat_mu is not None: us.DOCK.seat_mu = a.seat_mu
+    if a.lag: latency.LAG = tuple(int(v) for v in a.lag.split(","))
+    SPAWN_START[0] = a.spawn_start
     for seed in [int(s) for s in a.seeds.split(",")]:
         p = (swing.Params(cable_k=a.cable_k) if a.design == "swing" else swing.Bars(cable_k=a.cable_k) if a.design == "bars"
              else swing.Rods(cable_k=a.cable_k) if a.design == "rods" else strapswing.Straps(cable_k=a.cable_k) if a.design == "straps"
@@ -216,7 +342,8 @@ def main():
                                     **(dict(zip(("k_rx", "k_ry", "k_rz"), (float(v) for v in a.k_rxyz.split(",")))) if a.k_rxyz else {}),
                                     **({"rot_pivot": tuple(float(v) for v in a.rot_pivot.split(","))} if a.rot_pivot else {}),
                                     **({"rot_solref": tuple(float(v) for v in a.rot_solref.split(","))} if a.rot_solref else {}),
-                                    **({"guide": tuple(float(v) for v in a.guide.split(","))} if a.guide else {}),
+                                    **({"guide": tuple(float(v) for v in a.guide.split(","))} if a.guide else {}), guide_angle=a.guide_angle,
+                                    **({"cup": tuple(float(v) for v in a.cup.split(","))} if a.cup else {}),
                                     **({"x_travel": tuple(float(v) for v in a.x_travel.split(","))} if a.x_travel else {}),
                                     **(tip_kw(a.tip) if a.tip else {}),
                                     **({"face_offset": a.face_offset} if a.face_offset is not None else {}),
@@ -233,7 +360,7 @@ def main():
             if a.rod_y: p.rod_y = a.rod_y; p.bar_half_w = a.rod_y + 9.0
             if a.tab_z: p.tab_z = a.tab_z
         P[0] = p
-        model, data, bc, pol = ds.make(p, seat_mu=us.DOCK.seat_mu)
+        model, data, bc, pol = ds.make(p, vin=a.vin, seat_mu=us.DOCK.seat_mu)
         rng = np.random.default_rng(seed); rng_h = np.random.default_rng(seed + 1000)
         J = {n: model.jnt_qposadr[mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_JOINT, n)] for n in ("hood_y", "hood_z")}
         start = {}
@@ -243,7 +370,7 @@ def main():
             if a.design == "slider":
                 data.qpos[J["hood_y"]] = start["y"]/1e3; data.qpos[J["hood_z"]] = -p.hood_drop/1e3; mujoco.mj_forward(model, data)
         dg.reset = reset
-        latency.enable(pol, bc, seed=seed, official=False, scoot=True)
+        LAT_RESET[0] = latency.enable(pol, bc, seed=seed, official=False, scoot=True)
         sess = ort.InferenceSession(a.undock if hasattr(a, "undock") else us.UNDOCK); pol.undock_session = sess
         verts = robot_vertices(model)
         if a.design == "swing": boxes = [(np.min(B, 0), np.max(B, 0)) for B in swing.hanger_boxes(p).values()]
@@ -284,7 +411,8 @@ def main():
                 TR.append(dict(trial=stats["trial"], k=stats["k"], hood_duck_N=round(sum(pairs.values()), 2),
                                top=sorted(pairs.items(), key=lambda kv: -kv[1])[:3], hood_x=None if jx is None else round(q[jx]*1e3, 2),
                                hood_z=round(q[J["hood_z"]]*1e3, 2), hood_y=round(q[J["hood_y"]]*1e3, 2),
-                               trunk_x=round(q[0]*1e3, 1), lip=any({c.geom1, c.geom2} & stop_g for c in data_.contact[:data_.ncon])))
+                               trunk_x=round(q[0]*1e3, 1), lip=any({c.geom1, c.geom2} & stop_g for c in data_.contact[:data_.ncon]),
+                               tip=[round(float(v_), 2) for v_ in dk.tip_error(model_, data_)]))
             if stats["k"] % 2 == 0 and a.design == "bars":
                 stats["edge"] = min(stats["edge"], bar_edge_clearance(model_, data_, p, hb))
             if CJ:
@@ -313,19 +441,23 @@ def main():
         dg.step_control = step
         for t in range(a.n):
             x0, y0, yaw0 = rng.uniform(380, 460), rng.uniform(-40, 40), 180 + rng.uniform(-12, 12)
+            if a.wide_starts:                          # further off: the same draws, spread (the trials' own stay as they were)
+                x0, y0, yaw0 = 330 + (x0 - 380)*2.5, y0*2.0, 180 + (yaw0 - 180)*2.0
             nx, ny, nyaw = rng.normal(0, 5), rng.normal(0, 3), rng.normal(0, 1)
             th = rng_h.uniform(0, 2*np.pi); p.cable_pre = (0.0, a.cable_pre*math.cos(th), a.cable_pre*math.sin(th))
             start["y"] = rng_h.uniform(-a.start_y, a.start_y)
             stats.pop("hx0", None); stats.pop("hx1", None)
+            if a.routine: sim_robot.TRACE = [] if (a.save and t == a.save_t and seed == int(a.seeds.split(",")[0])) else None
             stats.update(k=0, clear=1e9, hy=0.0, hz=-1e9, lip=0, board=0, edge=1e9, seat=0.0, tab=0.0, rodclr=1e9, short=0.0, in_max=0.0, tw_max=0.0, in_lim=0, n=0, lift=0.0, topy=0.0, trial=f"{seed}-{t}", rec=bool(a.save and t == a.save_t and seed == int(a.seeds.split(",")[0])))
             TOUCH.clear()
-            r = ds.run(model, data, bc, pol, p, us.DOCK, x0, y0, yaw0, nx, ny, nyaw)
+            r = ds.run(model, data, bc, pol, p, us.DOCK, x0, y0, yaw0, nx, ny, nyaw) if not a.from_spawn else from_spawn(model, data, bc, pol, a.from_spawn)
             touch = dict(TOUCH)
             dock_stats = dict(stats)
             flex_docked = dict(flex_docked_lift_mm=round(float(data.qpos[J["hood_z"]]*1e3), 2), flex_docked_y_mm=round(float(data.qpos[J["hood_y"]]*1e3), 2)) \
                 if a.design == "flex" and r["ok"] else {}
-            u = us.undock(model, data, bc, pol, sess, out_mm=a.out_mm) if r["ok"] else {}
-            row = dict(seed=seed, t=t, docked=bool(r["ok"]), usb_drops=r["usb_drops"], err=r["err"], after_sit=r["after_sit"], touch=touch,
+            stats["undock_k"] = len(REC)
+            u = us.undock(model, data, bc, pol, sess, out_mm=a.out_mm) if r["ok"] and not a.dock_only else {}
+            row = dict(seed=seed, t=t, docked=bool(r["ok"]), usb_drops=r["usb_drops"], err=r["err"], after_sit=r["after_sit"], **{k: r[k] for k in ("after_turn", "at_stop", "turn_s", "retries") if k in r}, touch=touch,
                        start=[round(x0), round(y0), round(yaw0, 1)], cable_pre=[round(v, 3) for v in p.cable_pre],
                        hood_start_y=round(start["y"], 1) if a.design == "slider" else 0.0,
                        dock_hood_max_y=round(dock_stats["hy"], 1), dock_stop_contacts=dock_stats["lip"], dock_board_contacts=dock_stats["board"],
@@ -343,10 +475,13 @@ def main():
                        **(dict(flex_x_range_mm=[round(stats.get("hx0", 0.0), 2), round(stats.get("hx1", 0.0), 2)], **flex_docked) if a.design == "flex" else {}), **u)
             res.append(row); print(json.dumps(row, default=float), flush=True)
             if stats["rec"]:
-                import pickle; pickle.dump(dict(qpos=np.array(REC), p=p.__dict__, design=a.design), open(a.save, "wb")); stats["rec"] = False
+                import pickle
+                pickle.dump(dict(qpos=np.array(REC), p=p.__dict__, design=a.design, undock_k=stats.get("undock_k"),
+                                 **(dict(trace=sim_robot.TRACE, row=row) if a.routine else {})), open(a.save, "wb")); stats["rec"] = False
         dg.reset, dg.step_control = _reset, _step
     ok = [r for r in res if r["docked"]]
     summ = dict(design=a.design, out_mm=a.out_mm, friction_N=a.friction if a.design == "slider" else 0.0, cable_k=a.cable_k, cable_pre_N=a.cable_pre, mag_N=a.mag,
+                mag_model=a.mag_model, mag_d50=a.mag_d50 if a.mag_model == "real" else None, undock=os.path.basename(getattr(a, "undock", us.UNDOCK)), strategy=a.strategy, seat_mu=us.DOCK.seat_mu, lag=list(latency.LAG), vin=a.vin,
                 runs=len(res), docked=len(ok), usb_drops=sum(r["usb_drops"] > 0 for r in ok), released=sum(r.get("release_s") is not None for r in ok),
                 stood=sum(bool(r.get("stood")) for r in ok), walked=sum(bool(r.get("walked")) for r in ok),
                 release_s_max=max((r["release_s"] for r in ok if r.get("release_s") is not None), default=None),

@@ -1,0 +1,2 @@
+base|vx=0.05|Released undocking
+open|start=7,scoot=20,a_nod=0.3:1.0,neck=-0.39,ramp=0.5,rock=0.5:1.0:-0.08,vx=0.08,final=3:0.05,still=1.5|New schedule, open loop

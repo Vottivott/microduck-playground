@@ -38,7 +38,9 @@ def make(p: dk.Params, vin=7.6):
     if not all(os.path.exists(os.path.join(POL, f)) for f in ("velstand.onnx", "alpha_sitstand.onnx")):
         sys.exit("set MICRODUCK_POLICY_DIR to a folder with velstand.onnx and alpha_sitstand.onnx (pollen-robotics/microduck-policies)")
     spec = dk.modify_robot(dk.build_scene(p, ROBOT_DIR), p)
-    bam_model = ip.load_bam_model(ip.BAM_KP_FW, vin, 1.75)
+    # the XL330's firmware current limit (A): 1.75 as shipped; MICRODOCK_MAX_CURRENT=0 for none (robotd's default: position
+    # control, the impact guard off, where the factory firmware does not enforce it; the training's BAM has none)
+    bam_model = ip.load_bam_model(ip.BAM_KP_FW, vin, float(os.environ.get("MICRODOCK_MAX_CURRENT", "1.75")))
     from bam.mujoco import MujocoController
     kt = bam_model.kt.value; R = bam_model.R.value; force_limit = bam_model.actuator.vin * kt / R
     names = []

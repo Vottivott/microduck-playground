@@ -1,0 +1,5 @@
+rest2_dock|--routine_params robot --runtime all
+rest30_dock|--routine_params robot --runtime all --routine_set hold=30.0
+rest30_seat|--routine_params robot --runtime all --routine_set hold=30.0,rest_on=seat
+delay2|--routine_params robot --runtime all --runtime_cfg connect_delay=2.0 --routine_set hold=10.0
+delay_never|--routine_params robot --runtime all --runtime_cfg connect_delay=None --routine_set hold=10.0

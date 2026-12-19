@@ -1,0 +1,4 @@
+bl_live_ccw|--routine_params robot
+bl_live_cw|--routine_params robot --routine_set turn_dir=-1
+bl_rt_ccw|--routine_params robot --runtime all
+bl_rt_cw|--routine_params robot --runtime all --routine_set turn_dir=-1

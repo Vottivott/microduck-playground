@@ -1,0 +1,8 @@
+live|
+all|--runtime all
+all_t06|--runtime all --routine_set '{"turn_wz":0.6,"turn_fine":[0.45,0.35]}'
+all_t08|--runtime all --routine_set '{"turn_wz":0.8}'
+all_t13|--runtime all --routine_set '{"turn_wz":1.3}'
+all_y40|--runtime all --routine_set '{"yaim":-40}'
+all_y50|--runtime all --routine_set '{"yaim":-50}'
+all_y60|--runtime all --routine_set '{"yaim":-60}'

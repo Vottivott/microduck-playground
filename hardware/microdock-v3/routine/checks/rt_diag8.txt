@@ -1,0 +1,4 @@
+bl_rt_ccw_y30|--routine_params robot --runtime all --routine_set yaim=30.0
+bl_rt_ccw_y40|--routine_params robot --runtime all --routine_set yaim=40.0
+bl_live_ccw_y15|--routine_params robot --routine_set yaim=15.0
+bl_live_ccw_y25|--routine_params robot --routine_set yaim=25.0

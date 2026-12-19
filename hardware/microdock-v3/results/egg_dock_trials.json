@@ -137,6 +137,11 @@
      3.7,
      61.2
     ],
+    "after_turn": [
+     239.2,
+     26.8,
+     6.5
+    ],
     "touch": {
      "at2mm": {
       "y": 1.2,
@@ -185,7 +190,7 @@
     "scoot_max_hood_force": 13.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.5,
+    "walk_mm": 244.0,
     "walked": true
    },
    {
@@ -203,6 +208,11 @@
      -13.7,
      -2.1,
      62.0
+    ],
+    "after_turn": [
+     209.8,
+     -14.5,
+     4.4
     ],
     "touch": {
      "at2mm": {
@@ -252,7 +262,7 @@
     "scoot_max_hood_force": 12.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.1,
+    "walk_mm": 246.0,
     "walked": true
    },
    {
@@ -270,6 +280,11 @@
      -0.9,
      7.1,
      61.2
+    ],
+    "after_turn": [
+     236.3,
+     7.7,
+     10.0
     ],
     "touch": {
      "at2mm": {
@@ -319,7 +334,7 @@
     "scoot_max_hood_force": 28.5,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.8,
+    "walk_mm": 243.4,
     "walked": true
    },
    {
@@ -337,6 +352,11 @@
      -6.8,
      6.9,
      61.3
+    ],
+    "after_turn": [
+     234.5,
+     2.0,
+     9.1
     ],
     "touch": {
      "at2mm": {
@@ -386,7 +406,7 @@
     "scoot_max_hood_force": 16.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.8,
+    "walk_mm": 244.4,
     "walked": true
    },
    {
@@ -404,6 +424,11 @@
      2.5,
      4.7,
      61.4
+    ],
+    "after_turn": [
+     231.1,
+     8.2,
+     8.0
     ],
     "touch": {
      "at2mm": {
@@ -453,7 +478,7 @@
     "scoot_max_hood_force": 32.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.7,
+    "walk_mm": 249.0,
     "walked": true
    },
    {
@@ -471,6 +496,11 @@
      -0.2,
      5.0,
      61.0
+    ],
+    "after_turn": [
+     240.5,
+     6.7,
+     8.3
     ],
     "touch": {
      "at2mm": {
@@ -520,7 +550,7 @@
     "scoot_max_hood_force": 24.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 247.3,
+    "walk_mm": 243.0,
     "walked": true
    },
    {
@@ -538,6 +568,11 @@
      -7.9,
      -5.5,
      62.0
+    ],
+    "after_turn": [
+     208.6,
+     -13.4,
+     1.1
     ],
     "touch": {
      "at2mm": {
@@ -587,7 +622,7 @@
     "scoot_max_hood_force": 23.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 259.5,
+    "walk_mm": 257.0,
     "walked": true
    },
    {
@@ -605,6 +640,11 @@
      9.7,
      2.7,
      61.4
+    ],
+    "after_turn": [
+     233.7,
+     13.3,
+     6.3
     ],
     "touch": {
      "at2mm": {
@@ -654,7 +694,7 @@
     "scoot_max_hood_force": 12.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.2,
+    "walk_mm": 249.7,
     "walked": true
    },
    {
@@ -672,6 +712,11 @@
      3.0,
      7.1,
      61.2
+    ],
+    "after_turn": [
+     238.9,
+     11.9,
+     9.5
     ],
     "touch": {
      "at2mm": {
@@ -721,7 +766,7 @@
     "scoot_max_hood_force": 22.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 251.4,
+    "walk_mm": 251.6,
     "walked": true
    },
    {
@@ -739,6 +784,11 @@
      4.7,
      4.5,
      61.2
+    ],
+    "after_turn": [
+     236.0,
+     10.0,
+     7.9
     ],
     "touch": {
      "at2mm": {
@@ -788,7 +838,7 @@
     "scoot_max_hood_force": 11.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.9,
+    "walk_mm": 243.8,
     "walked": true
    },
    {
@@ -806,6 +856,11 @@
      7.2,
      7.0,
      61.2
+    ],
+    "after_turn": [
+     236.9,
+     16.1,
+     10.1
     ],
     "touch": {
      "at2mm": {
@@ -855,7 +910,7 @@
     "scoot_max_hood_force": 16.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.1,
+    "walk_mm": 245.8,
     "walked": true
    },
    {
@@ -873,6 +928,11 @@
      -16.8,
      -0.8,
      62.1
+    ],
+    "after_turn": [
+     206.1,
+     -17.8,
+     5.2
     ],
     "touch": {
      "at2mm": {
@@ -922,7 +982,7 @@
     "scoot_max_hood_force": 18.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.0,
+    "walk_mm": 239.3,
     "walked": true
    },
    {
@@ -940,6 +1000,11 @@
      -16.9,
      -1.1,
      62.1
+    ],
+    "after_turn": [
+     210.6,
+     -18.2,
+     4.9
     ],
     "touch": {
      "at2mm": {
@@ -989,7 +1054,7 @@
     "scoot_max_hood_force": 11.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.7,
+    "walk_mm": 243.4,
     "walked": true
    },
    {
@@ -1007,6 +1072,11 @@
      4.5,
      3.1,
      61.3
+    ],
+    "after_turn": [
+     235.5,
+     8.1,
+     6.4
     ],
     "touch": {
      "at2mm": {
@@ -1056,7 +1126,7 @@
     "scoot_max_hood_force": 24.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.7,
+    "walk_mm": 241.6,
     "walked": true
    },
    {
@@ -1074,6 +1144,11 @@
      6.2,
      5.0,
      61.3
+    ],
+    "after_turn": [
+     234.1,
+     13.2,
+     8.2
     ],
     "touch": {
      "at2mm": {
@@ -1123,7 +1198,7 @@
     "scoot_max_hood_force": 17.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.4,
+    "walk_mm": 243.2,
     "walked": true
    },
    {
@@ -1141,6 +1216,11 @@
      -1.5,
      -5.0,
      62.1
+    ],
+    "after_turn": [
+     210.2,
+     -6.9,
+     1.9
     ],
     "touch": {
      "at2mm": {
@@ -1209,6 +1289,11 @@
      4.1,
      61.2
     ],
+    "after_turn": [
+     234.7,
+     11.5,
+     7.5
+    ],
     "touch": {
      "at2mm": {
       "y": 0.59,
@@ -1257,7 +1342,7 @@
     "scoot_max_hood_force": 11.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 256.3,
+    "walk_mm": 249.0,
     "walked": true
    },
    {
@@ -1275,6 +1360,11 @@
      4.8,
      5.1,
      61.4
+    ],
+    "after_turn": [
+     233.0,
+     11.5,
+     8.7
     ],
     "touch": {
      "at2mm": {
@@ -1324,7 +1414,7 @@
     "scoot_max_hood_force": 23.2,
     "stood": true,
     "stand_max_hood_force": 8.0,
-    "walk_mm": 259.5,
+    "walk_mm": 253.5,
     "walked": true
    },
    {
@@ -1342,6 +1432,11 @@
      -1.3,
      3.3,
      61.5
+    ],
+    "after_turn": [
+     230.9,
+     2.8,
+     6.4
     ],
     "touch": {
      "at2mm": {
@@ -1391,7 +1486,7 @@
     "scoot_max_hood_force": 23.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 247.1,
+    "walk_mm": 246.0,
     "walked": true
    },
    {
@@ -1409,6 +1504,11 @@
      15.9,
      3.7,
      61.3
+    ],
+    "after_turn": [
+     235.3,
+     20.7,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -1458,7 +1558,7 @@
     "scoot_max_hood_force": 7.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.3,
+    "walk_mm": 247.1,
     "walked": true
    },
    {
@@ -1476,6 +1576,11 @@
      13.9,
      2.0,
      61.3
+    ],
+    "after_turn": [
+     233.8,
+     16.7,
+     5.7
     ],
     "touch": {
      "at2mm": {
@@ -1525,7 +1630,7 @@
     "scoot_max_hood_force": 43.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 263.1,
+    "walk_mm": 264.4,
     "walked": true
    },
    {
@@ -1543,6 +1648,11 @@
      4.9,
      5.8,
      61.2
+    ],
+    "after_turn": [
+     234.5,
+     12.2,
+     8.1
     ],
     "touch": {
      "at2mm": {
@@ -1592,7 +1702,7 @@
     "scoot_max_hood_force": 12.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 247.9,
+    "walk_mm": 243.7,
     "walked": true
    },
    {
@@ -1610,6 +1720,11 @@
      -14.3,
      -2.9,
      62.1
+    ],
+    "after_turn": [
+     206.6,
+     -17.1,
+     4.2
     ],
     "touch": {
      "at2mm": {
@@ -1659,7 +1774,7 @@
     "scoot_max_hood_force": 25.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.7,
+    "walk_mm": 240.4,
     "walked": true
    },
    {
@@ -1677,6 +1792,11 @@
      -11.8,
      -2.6,
      62.1
+    ],
+    "after_turn": [
+     207.8,
+     -13.9,
+     3.1
     ],
     "touch": {
      "at2mm": {
@@ -1726,7 +1846,7 @@
     "scoot_max_hood_force": 9.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.1,
+    "walk_mm": 244.8,
     "walked": true
    },
    {
@@ -1744,6 +1864,11 @@
      -9.6,
      7.2,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     0.1,
+     10.6
     ],
     "touch": {
      "at2mm": {
@@ -1793,7 +1918,7 @@
     "scoot_max_hood_force": 9.5,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.0,
+    "walk_mm": 244.7,
     "walked": true
    },
    {
@@ -1811,6 +1936,11 @@
      13.7,
      8.2,
      61.2
+    ],
+    "after_turn": [
+     236.0,
+     24.6,
+     11.2
     ],
     "touch": {
      "at2mm": {
@@ -1860,7 +1990,7 @@
     "scoot_max_hood_force": 24.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.5,
+    "walk_mm": 254.1,
     "walked": true
    },
    {
@@ -1878,6 +2008,11 @@
      13.4,
      3.0,
      61.4
+    ],
+    "after_turn": [
+     233.4,
+     17.5,
+     6.9
     ],
     "touch": {
      "at2mm": {
@@ -1919,7 +2054,7 @@
     ],
     "flex_docked_lift_mm": 7.88,
     "flex_docked_y_mm": 2.91,
-    "out_mm": 70.2,
+    "out_mm": 70.3,
     "release_s": 1.34,
     "scoot_s": 2.32,
     "scoot_max_yaw": 2.6,
@@ -1927,7 +2062,7 @@
     "scoot_max_hood_force": 18.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.0,
+    "walk_mm": 253.1,
     "walked": true
    },
    {
@@ -1945,6 +2080,11 @@
      0.1,
      5.0,
      61.2
+    ],
+    "after_turn": [
+     236.9,
+     6.1,
+     8.3
     ],
     "touch": {
      "at2mm": {
@@ -1994,7 +2134,7 @@
     "scoot_max_hood_force": 143.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.5,
+    "walk_mm": 242.4,
     "walked": true
    },
    {
@@ -2012,6 +2152,11 @@
      7.6,
      4.4,
      61.3
+    ],
+    "after_turn": [
+     235.1,
+     13.3,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -2061,7 +2206,7 @@
     "scoot_max_hood_force": 18.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.7,
+    "walk_mm": 243.3,
     "walked": true
    },
    {
@@ -2079,6 +2224,11 @@
      -3.7,
      -1.9,
      62.1
+    ],
+    "after_turn": [
+     207.1,
+     -5.4,
+     5.0
     ],
     "touch": {
      "at2mm": {
@@ -2128,7 +2278,7 @@
     "scoot_max_hood_force": 10.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 253.9,
+    "walk_mm": 253.7,
     "walked": true
    },
    {
@@ -2146,6 +2296,11 @@
      -23.2,
      -3.5,
      62.0
+    ],
+    "after_turn": [
+     206.5,
+     -26.4,
+     3.3
     ],
     "touch": {
      "at2mm": {
@@ -2195,7 +2350,7 @@
     "scoot_max_hood_force": 20.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.0,
+    "walk_mm": 237.7,
     "walked": true
    },
    {
@@ -2213,6 +2368,11 @@
      -1.7,
      3.3,
      61.3
+    ],
+    "after_turn": [
+     232.6,
+     1.9,
+     7.1
     ],
     "touch": {
      "at2mm": {
@@ -2262,7 +2422,7 @@
     "scoot_max_hood_force": 9.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.3,
+    "walk_mm": 242.2,
     "walked": true
    },
    {
@@ -2280,6 +2440,11 @@
      6.8,
      5.1,
      61.3
+    ],
+    "after_turn": [
+     233.0,
+     13.1,
+     7.8
     ],
     "touch": {
      "at2mm": {
@@ -2329,7 +2494,7 @@
     "scoot_max_hood_force": 16.5,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.9,
+    "walk_mm": 245.6,
     "walked": true
    },
    {
@@ -2347,6 +2512,11 @@
      10.5,
      6.3,
      61.1
+    ],
+    "after_turn": [
+     239.0,
+     18.5,
+     8.5
     ],
     "touch": {
      "at2mm": {
@@ -2396,7 +2566,7 @@
     "scoot_max_hood_force": 22.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.1,
+    "walk_mm": 240.8,
     "walked": true
    },
    {
@@ -2414,6 +2584,11 @@
      1.4,
      4.1,
      61.2
+    ],
+    "after_turn": [
+     234.8,
+     6.8,
+     7.1
     ],
     "touch": {
      "at2mm": {
@@ -2463,7 +2638,7 @@
     "scoot_max_hood_force": 24.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.2,
+    "walk_mm": 241.7,
     "walked": true
    },
    {
@@ -2481,6 +2656,11 @@
      5.5,
      3.5,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     9.9,
+     6.0
     ],
     "touch": {
      "at2mm": {
@@ -2530,7 +2710,7 @@
     "scoot_max_hood_force": 35.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.8,
+    "walk_mm": 250.5,
     "walked": true
    },
    {
@@ -2548,6 +2728,11 @@
      -1.6,
      4.5,
      61.2
+    ],
+    "after_turn": [
+     236.7,
+     4.2,
+     7.7
     ],
     "touch": {
      "at2mm": {
@@ -2597,7 +2782,7 @@
     "scoot_max_hood_force": 25.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.1,
+    "walk_mm": 241.5,
     "walked": true
    },
    {
@@ -2615,6 +2800,11 @@
      11.1,
      5.5,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     18.4,
+     8.0
     ],
     "touch": {
      "at2mm": {
@@ -2656,7 +2846,7 @@
     ],
     "flex_docked_lift_mm": 7.85,
     "flex_docked_y_mm": 2.37,
-    "out_mm": 70.7,
+    "out_mm": 70.1,
     "release_s": 1.3,
     "scoot_s": 2.24,
     "scoot_max_yaw": 2.7,
@@ -2664,7 +2854,7 @@
     "scoot_max_hood_force": 46.5,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 258.8,
+    "walk_mm": 244.5,
     "walked": true
    },
    {
@@ -2682,6 +2872,11 @@
      1.1,
      6.5,
      61.2
+    ],
+    "after_turn": [
+     238.4,
+     9.2,
+     9.9
     ],
     "touch": {
      "at2mm": {
@@ -2731,7 +2926,7 @@
     "scoot_max_hood_force": 19.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 256.3,
+    "walk_mm": 253.6,
     "walked": true
    },
    {
@@ -2749,6 +2944,11 @@
      19.4,
      4.9,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     25.7,
+     7.3
     ],
     "touch": {
      "at2mm": {
@@ -2785,20 +2985,20 @@
     "hood_max_lift_mm": 13.8,
     "bar_edge_clearance_mm": null,
     "flex_x_range_mm": [
-     -0.54,
+     -0.47,
      0.54
     ],
     "flex_docked_lift_mm": 7.71,
     "flex_docked_y_mm": 4.78,
-    "out_mm": 71.1,
+    "out_mm": 71.4,
     "release_s": 1.36,
-    "scoot_s": 3.24,
-    "scoot_max_yaw": 4.6,
-    "scoot_max_tilt": 5.8,
-    "scoot_max_hood_force": 23.1,
+    "scoot_s": 3.34,
+    "scoot_max_yaw": 4.4,
+    "scoot_max_tilt": 5.4,
+    "scoot_max_hood_force": 22.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 237.8,
+    "walk_mm": 242.8,
     "walked": true
    },
    {
@@ -2816,6 +3016,11 @@
      8.9,
      5.5,
      61.2
+    ],
+    "after_turn": [
+     235.5,
+     16.2,
+     8.2
     ],
     "touch": {
      "at2mm": {
@@ -2865,7 +3070,7 @@
     "scoot_max_hood_force": 18.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.2,
+    "walk_mm": 242.0,
     "walked": true
    },
    {
@@ -2883,6 +3088,11 @@
      10.2,
      3.9,
      61.1
+    ],
+    "after_turn": [
+     238.5,
+     15.2,
+     7.3
     ],
     "touch": {
      "at2mm": {
@@ -2932,7 +3142,7 @@
     "scoot_max_hood_force": 23.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 251.9,
+    "walk_mm": 259.0,
     "walked": true
    },
    {
@@ -2950,6 +3160,11 @@
      -23.7,
      -5.4,
      62.0
+    ],
+    "after_turn": [
+     210.8,
+     -29.3,
+     2.3
     ],
     "touch": {
      "at2mm": {
@@ -2999,7 +3214,7 @@
     "scoot_max_hood_force": 17.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 238.1,
+    "walk_mm": 243.3,
     "walked": true
    },
    {
@@ -3017,6 +3232,11 @@
      -10.2,
      6.1,
      61.4
+    ],
+    "after_turn": [
+     232.0,
+     -2.5,
+     8.8
     ],
     "touch": {
      "at2mm": {
@@ -3066,7 +3286,7 @@
     "scoot_max_hood_force": 16.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.1,
+    "walk_mm": 239.9,
     "walked": true
    },
    {
@@ -3084,6 +3304,11 @@
      11.2,
      5.5,
      61.2
+    ],
+    "after_turn": [
+     238.3,
+     18.4,
+     8.5
     ],
     "touch": {
      "at2mm": {
@@ -3133,7 +3358,7 @@
     "scoot_max_hood_force": 12.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.2,
+    "walk_mm": 242.2,
     "walked": true
    },
    {
@@ -3151,6 +3376,11 @@
      16.8,
      4.1,
      61.2
+    ],
+    "after_turn": [
+     234.9,
+     22.0,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -3200,7 +3430,7 @@
     "scoot_max_hood_force": 10.7,
     "stood": true,
     "stand_max_hood_force": 3.3,
-    "walk_mm": 267.8,
+    "walk_mm": 264.8,
     "walked": true
    },
    {
@@ -3218,6 +3448,11 @@
      14.8,
      3.5,
      61.3
+    ],
+    "after_turn": [
+     234.1,
+     19.0,
+     6.9
     ],
     "touch": {
      "at2mm": {
@@ -3267,7 +3502,7 @@
     "scoot_max_hood_force": 14.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 231.1,
+    "walk_mm": 235.4,
     "walked": true
    },
    {
@@ -3285,6 +3520,11 @@
      2.9,
      5.6,
      61.2
+    ],
+    "after_turn": [
+     239.5,
+     10.3,
+     9.0
     ],
     "touch": {
      "at2mm": {
@@ -3334,7 +3574,7 @@
     "scoot_max_hood_force": 15.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.3,
+    "walk_mm": 246.7,
     "walked": true
    },
    {
@@ -3352,6 +3592,11 @@
      20.1,
      5.3,
      61.2
+    ],
+    "after_turn": [
+     237.9,
+     26.9,
+     8.1
     ],
     "touch": {
      "at2mm": {
@@ -3401,7 +3646,7 @@
     "scoot_max_hood_force": 42.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 252.5,
+    "walk_mm": 251.5,
     "walked": true
    },
    {
@@ -3419,6 +3664,11 @@
      12.8,
      2.6,
      61.4
+    ],
+    "after_turn": [
+     232.2,
+     15.6,
+     6.7
     ],
     "touch": {
      "at2mm": {
@@ -3468,7 +3718,7 @@
     "scoot_max_hood_force": 11.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 255.2,
+    "walk_mm": 253.8,
     "walked": true
    },
    {
@@ -3486,6 +3736,11 @@
      6.6,
      1.9,
      61.3
+    ],
+    "after_turn": [
+     233.2,
+     8.9,
+     6.1
     ],
     "touch": {
      "at2mm": {
@@ -3535,7 +3790,7 @@
     "scoot_max_hood_force": 18.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.5,
+    "walk_mm": 248.8,
     "walked": true
    },
    {
@@ -3553,6 +3808,11 @@
      -17.0,
      -5.2,
      62.1
+    ],
+    "after_turn": [
+     207.1,
+     -22.4,
+     2.9
     ],
     "touch": {
      "at2mm": {
@@ -3602,7 +3862,7 @@
     "scoot_max_hood_force": 12.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 251.3,
+    "walk_mm": 253.9,
     "walked": true
    },
    {
@@ -3620,6 +3880,11 @@
      -4.6,
      5.9,
      61.3
+    ],
+    "after_turn": [
+     234.6,
+     2.9,
+     8.6
     ],
     "touch": {
      "at2mm": {
@@ -3669,7 +3934,7 @@
     "scoot_max_hood_force": 32.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 234.9,
+    "walk_mm": 236.8,
     "walked": true
    },
    {
@@ -3687,6 +3952,11 @@
      2.7,
      3.5,
      61.3
+    ],
+    "after_turn": [
+     232.9,
+     6.9,
+     7.0
     ],
     "touch": {
      "at2mm": {
@@ -3736,7 +4006,7 @@
     "scoot_max_hood_force": 14.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.0,
+    "walk_mm": 252.1,
     "walked": true
    },
    {
@@ -3754,6 +4024,11 @@
      -11.8,
      -4.2,
      62.0
+    ],
+    "after_turn": [
+     207.6,
+     -15.9,
+     2.7
     ],
     "touch": {
      "at2mm": {
@@ -3803,7 +4078,7 @@
     "scoot_max_hood_force": 10.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.8,
+    "walk_mm": 242.4,
     "walked": true
    },
    {
@@ -3821,6 +4096,11 @@
      -4.3,
      -5.0,
      62.1
+    ],
+    "after_turn": [
+     207.4,
+     -9.8,
+     2.4
     ],
     "touch": {
      "at2mm": {
@@ -3870,7 +4150,7 @@
     "scoot_max_hood_force": 9.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.2,
+    "walk_mm": 240.2,
     "walked": true
    },
    {
@@ -3888,6 +4168,11 @@
      7.7,
      3.8,
      61.2
+    ],
+    "after_turn": [
+     237.4,
+     12.7,
+     7.1
     ],
     "touch": {
      "at2mm": {
@@ -3937,7 +4222,7 @@
     "scoot_max_hood_force": 35.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 235.9,
+    "walk_mm": 236.7,
     "walked": true
    },
    {
@@ -3955,6 +4240,11 @@
      1.2,
      4.1,
      61.2
+    ],
+    "after_turn": [
+     235.0,
+     6.3,
+     7.8
     ],
     "touch": {
      "at2mm": {
@@ -4004,7 +4294,7 @@
     "scoot_max_hood_force": 23.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 266.1,
+    "walk_mm": 262.8,
     "walked": true
    },
    {
@@ -4022,6 +4312,11 @@
      9.1,
      6.8,
      61.2
+    ],
+    "after_turn": [
+     236.3,
+     17.4,
+     9.8
     ],
     "touch": {
      "at2mm": {
@@ -4071,7 +4366,7 @@
     "scoot_max_hood_force": 13.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.3,
+    "walk_mm": 243.2,
     "walked": true
    },
    {
@@ -4089,6 +4384,11 @@
      3.4,
      4.8,
      61.4
+    ],
+    "after_turn": [
+     232.3,
+     9.8,
+     7.6
     ],
     "touch": {
      "at2mm": {
@@ -4138,7 +4438,7 @@
     "scoot_max_hood_force": 22.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.4,
+    "walk_mm": 249.0,
     "walked": true
    },
    {
@@ -4156,6 +4456,11 @@
      -24.9,
      -3.0,
      62.1
+    ],
+    "after_turn": [
+     210.4,
+     -28.2,
+     4.3
     ],
     "touch": {
      "at2mm": {
@@ -4205,7 +4510,7 @@
     "scoot_max_hood_force": 17.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 247.3,
+    "walk_mm": 244.3,
     "walked": true
    },
    {
@@ -4223,6 +4528,11 @@
      -4.5,
      -4.3,
      62.0
+    ],
+    "after_turn": [
+     207.5,
+     -8.1,
+     1.8
     ],
     "touch": {
      "at2mm": {
@@ -4272,7 +4582,7 @@
     "scoot_max_hood_force": 35.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.4,
+    "walk_mm": 249.5,
     "walked": true
    },
    {
@@ -4290,6 +4600,11 @@
      -27.4,
      -3.2,
      62.0
+    ],
+    "after_turn": [
+     208.8,
+     -30.3,
+     4.6
     ],
     "touch": {
      "at2mm": {
@@ -4339,7 +4654,7 @@
     "scoot_max_hood_force": 10.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 251.1,
+    "walk_mm": 253.2,
     "walked": true
    },
    {
@@ -4357,6 +4672,11 @@
      -5.3,
      4.1,
      61.6
+    ],
+    "after_turn": [
+     229.4,
+     -1.5,
+     6.8
     ],
     "touch": {
      "at2mm": {
@@ -4406,7 +4726,7 @@
     "scoot_max_hood_force": 19.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 238.0,
+    "walk_mm": 243.7,
     "walked": true
    },
    {
@@ -4424,6 +4744,11 @@
      -0.3,
      -2.2,
      62.0
+    ],
+    "after_turn": [
+     207.5,
+     -1.2,
+     4.1
     ],
     "touch": {
      "at2mm": {
@@ -4473,7 +4798,7 @@
     "scoot_max_hood_force": 17.4,
     "stood": true,
     "stand_max_hood_force": 2.3,
-    "walk_mm": 255.8,
+    "walk_mm": 257.0,
     "walked": true
    },
    {
@@ -4491,6 +4816,11 @@
      7.0,
      7.6,
      61.1
+    ],
+    "after_turn": [
+     240.0,
+     16.8,
+     10.1
     ],
     "touch": {
      "at2mm": {
@@ -4540,7 +4870,7 @@
     "scoot_max_hood_force": 12.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.6,
+    "walk_mm": 241.0,
     "walked": true
    },
    {
@@ -4558,6 +4888,11 @@
      -13.4,
      -5.4,
      62.1
+    ],
+    "after_turn": [
+     213.8,
+     -19.8,
+     2.1
     ],
     "touch": {
      "at2mm": {
@@ -4607,7 +4942,7 @@
     "scoot_max_hood_force": 21.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.9,
+    "walk_mm": 244.5,
     "walked": true
    },
    {
@@ -4625,6 +4960,11 @@
      2.9,
      -4.2,
      62.1
+    ],
+    "after_turn": [
+     208.7,
+     -0.7,
+     2.4
     ],
     "touch": {
      "at2mm": {
@@ -4674,7 +5014,7 @@
     "scoot_max_hood_force": 11.7,
     "stood": true,
     "stand_max_hood_force": 2.3,
-    "walk_mm": 257.1,
+    "walk_mm": 253.4,
     "walked": true
    },
    {
@@ -4692,6 +5032,11 @@
      -4.4,
      6.6,
      61.4
+    ],
+    "after_turn": [
+     233.7,
+     4.5,
+     9.6
     ],
     "touch": {
      "at2mm": {
@@ -4741,7 +5086,7 @@
     "scoot_max_hood_force": 35.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.5,
+    "walk_mm": 243.8,
     "walked": true
    },
    {
@@ -4759,6 +5104,11 @@
      4.9,
      6.5,
      61.2
+    ],
+    "after_turn": [
+     237.1,
+     13.9,
+     8.9
     ],
     "touch": {
      "at2mm": {
@@ -4808,7 +5158,7 @@
     "scoot_max_hood_force": 18.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 237.2,
+    "walk_mm": 240.1,
     "walked": true
    },
    {
@@ -4826,6 +5176,11 @@
      -0.6,
      7.4,
      61.4
+    ],
+    "after_turn": [
+     232.6,
+     9.0,
+     10.2
     ],
     "touch": {
      "at2mm": {
@@ -4875,7 +5230,7 @@
     "scoot_max_hood_force": 9.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.9,
+    "walk_mm": 243.4,
     "walked": true
    },
    {
@@ -4893,6 +5248,11 @@
      15.5,
      -0.4,
      61.2
+    ],
+    "after_turn": [
+     236.6,
+     15.1,
+     3.3
     ],
     "touch": {
      "at2mm": {
@@ -4942,7 +5302,7 @@
     "scoot_max_hood_force": 21.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.2,
+    "walk_mm": 248.5,
     "walked": true
    },
    {
@@ -4960,6 +5320,11 @@
      2.6,
      6.3,
      61.3
+    ],
+    "after_turn": [
+     233.0,
+     10.9,
+     9.0
     ],
     "touch": {
      "at2mm": {
@@ -5009,7 +5374,7 @@
     "scoot_max_hood_force": 12.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.4,
+    "walk_mm": 249.1,
     "walked": true
    },
    {
@@ -5027,6 +5392,11 @@
      5.0,
      3.7,
      61.3
+    ],
+    "after_turn": [
+     235.2,
+     9.9,
+     6.9
     ],
     "touch": {
      "at2mm": {
@@ -5076,7 +5446,7 @@
     "scoot_max_hood_force": 12.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.6,
+    "walk_mm": 246.9,
     "walked": true
    },
    {
@@ -5094,6 +5464,11 @@
      -10.2,
      -5.8,
      62.1
+    ],
+    "after_turn": [
+     210.3,
+     -16.6,
+     1.7
     ],
     "touch": {
      "at2mm": {
@@ -5143,7 +5518,7 @@
     "scoot_max_hood_force": 10.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.5,
+    "walk_mm": 241.5,
     "walked": true
    },
    {
@@ -5161,6 +5536,11 @@
      -5.4,
      6.6,
      61.2
+    ],
+    "after_turn": [
+     237.2,
+     3.6,
+     9.2
     ],
     "touch": {
      "at2mm": {
@@ -5210,7 +5590,7 @@
     "scoot_max_hood_force": 10.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.8,
+    "walk_mm": 250.2,
     "walked": true
    },
    {
@@ -5228,6 +5608,11 @@
      0.9,
      5.7,
      61.4
+    ],
+    "after_turn": [
+     233.9,
+     8.5,
+     8.5
     ],
     "touch": {
      "at2mm": {
@@ -5277,7 +5662,7 @@
     "scoot_max_hood_force": 12.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 252.2,
+    "walk_mm": 253.7,
     "walked": true
    },
    {
@@ -5295,6 +5680,11 @@
      -13.4,
      -3.3,
      62.1
+    ],
+    "after_turn": [
+     206.1,
+     -17.1,
+     4.0
     ],
     "touch": {
      "at2mm": {
@@ -5344,7 +5734,7 @@
     "scoot_max_hood_force": 8.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.4,
+    "walk_mm": 246.6,
     "walked": true
    },
    {
@@ -5362,6 +5752,11 @@
      10.9,
      3.7,
      61.2
+    ],
+    "after_turn": [
+     236.8,
+     15.7,
+     6.6
     ],
     "touch": {
      "at2mm": {
@@ -5411,7 +5806,7 @@
     "scoot_max_hood_force": 14.3,
     "stood": true,
     "stand_max_hood_force": 1.5,
-    "walk_mm": 246.6,
+    "walk_mm": 246.4,
     "walked": true
    },
    {
@@ -5429,6 +5824,11 @@
      21.4,
      2.3,
      61.0
+    ],
+    "after_turn": [
+     239.8,
+     24.0,
+     6.4
     ],
     "touch": {
      "at2mm": {
@@ -5478,7 +5878,7 @@
     "scoot_max_hood_force": 9.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.2,
+    "walk_mm": 239.5,
     "walked": true
    },
    {
@@ -5496,6 +5896,11 @@
      -5.4,
      -5.5,
      62.1
+    ],
+    "after_turn": [
+     207.7,
+     -11.3,
+     2.2
     ],
     "touch": {
      "at2mm": {
@@ -5545,7 +5950,7 @@
     "scoot_max_hood_force": 17.8,
     "stood": true,
     "stand_max_hood_force": 1.3,
-    "walk_mm": 256.8,
+    "walk_mm": 256.5,
     "walked": true
    },
    {
@@ -5563,6 +5968,11 @@
      -7.2,
      -2.2,
      62.1
+    ],
+    "after_turn": [
+     207.6,
+     -8.5,
+     3.5
     ],
     "touch": {
      "at2mm": {
@@ -5612,7 +6022,7 @@
     "scoot_max_hood_force": 22.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.1,
+    "walk_mm": 245.8,
     "walked": true
    },
    {
@@ -5630,6 +6040,11 @@
      14.9,
      4.0,
      61.3
+    ],
+    "after_turn": [
+     235.4,
+     20.0,
+     8.1
     ],
     "touch": {
      "at2mm": {
@@ -5671,7 +6086,7 @@
     ],
     "flex_docked_lift_mm": 8.05,
     "flex_docked_y_mm": 4.15,
-    "out_mm": 70.4,
+    "out_mm": 70.1,
     "release_s": 1.32,
     "scoot_s": 2.22,
     "scoot_max_yaw": 3.4,
@@ -5679,7 +6094,7 @@
     "scoot_max_hood_force": 12.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 256.2,
+    "walk_mm": 245.9,
     "walked": true
    },
    {
@@ -5697,6 +6112,11 @@
      14.2,
      2.6,
      61.1
+    ],
+    "after_turn": [
+     237.1,
+     17.7,
+     6.3
     ],
     "touch": {
      "at2mm": {
@@ -5746,7 +6166,7 @@
     "scoot_max_hood_force": 21.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.3,
+    "walk_mm": 248.2,
     "walked": true
    },
    {
@@ -5764,6 +6184,11 @@
      8.8,
      5.3,
      61.6
+    ],
+    "after_turn": [
+     228.3,
+     14.3,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -5813,7 +6238,7 @@
     "scoot_max_hood_force": 22.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.5,
+    "walk_mm": 245.1,
     "walked": true
    },
    {
@@ -5831,6 +6256,11 @@
      15.7,
      5.3,
      61.2
+    ],
+    "after_turn": [
+     235.7,
+     21.5,
+     8.0
     ],
     "touch": {
      "at2mm": {
@@ -5880,7 +6310,7 @@
     "scoot_max_hood_force": 38.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.9,
+    "walk_mm": 242.6,
     "walked": true
    },
    {
@@ -5898,6 +6328,11 @@
      -10.6,
      -6.9,
      62.1
+    ],
+    "after_turn": [
+     209.0,
+     -17.3,
+     1.5
     ],
     "touch": {
      "at2mm": {
@@ -5947,7 +6382,7 @@
     "scoot_max_hood_force": 41.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.2,
+    "walk_mm": 242.0,
     "walked": true
    },
    {
@@ -5965,6 +6400,11 @@
      4.1,
      3.2,
      61.3
+    ],
+    "after_turn": [
+     233.1,
+     8.4,
+     6.8
     ],
     "touch": {
      "at2mm": {
@@ -6014,7 +6454,7 @@
     "scoot_max_hood_force": 25.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.3,
+    "walk_mm": 240.1,
     "walked": true
    },
    {
@@ -6032,6 +6472,11 @@
      -19.0,
      -2.8,
      62.0
+    ],
+    "after_turn": [
+     207.4,
+     -21.2,
+     4.3
     ],
     "touch": {
      "at2mm": {
@@ -6081,7 +6526,7 @@
     "scoot_max_hood_force": 13.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.8,
+    "walk_mm": 244.7,
     "walked": true
    },
    {
@@ -6099,6 +6544,11 @@
      2.9,
      5.2,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     9.1,
+     8.7
     ],
     "touch": {
      "at2mm": {
@@ -6148,7 +6598,7 @@
     "scoot_max_hood_force": 11.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.1,
+    "walk_mm": 248.1,
     "walked": true
    }
   ]
@@ -6285,6 +6735,11 @@
      3.7,
      61.2
     ],
+    "after_turn": [
+     239.2,
+     26.8,
+     6.5
+    ],
     "touch": {
      "at2mm": {
       "y": 0.86,
@@ -6333,7 +6788,7 @@
     "scoot_max_hood_force": 28.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.1,
+    "walk_mm": 242.5,
     "walked": true
    },
    {
@@ -6351,6 +6806,11 @@
      -13.7,
      -2.1,
      62.0
+    ],
+    "after_turn": [
+     209.8,
+     -14.5,
+     4.4
     ],
     "touch": {
      "at2mm": {
@@ -6400,7 +6860,7 @@
     "scoot_max_hood_force": 15.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.0,
+    "walk_mm": 245.9,
     "walked": true
    },
    {
@@ -6418,6 +6878,11 @@
      -0.9,
      7.1,
      61.2
+    ],
+    "after_turn": [
+     236.3,
+     7.7,
+     10.0
     ],
     "touch": {
      "at2mm": {
@@ -6467,7 +6932,7 @@
     "scoot_max_hood_force": 18.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 253.8,
+    "walk_mm": 248.7,
     "walked": true
    },
    {
@@ -6485,6 +6950,11 @@
      -6.8,
      6.9,
      61.3
+    ],
+    "after_turn": [
+     234.5,
+     2.0,
+     9.1
     ],
     "touch": {
      "at2mm": {
@@ -6534,7 +7004,7 @@
     "scoot_max_hood_force": 11.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 256.6,
+    "walk_mm": 256.9,
     "walked": true
    },
    {
@@ -6552,6 +7022,11 @@
      2.5,
      4.7,
      61.4
+    ],
+    "after_turn": [
+     231.1,
+     8.2,
+     8.0
     ],
     "touch": {
      "at2mm": {
@@ -6601,7 +7076,7 @@
     "scoot_max_hood_force": 12.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.8,
+    "walk_mm": 248.2,
     "walked": true
    },
    {
@@ -6619,6 +7094,11 @@
      -0.2,
      5.0,
      61.0
+    ],
+    "after_turn": [
+     240.5,
+     6.7,
+     8.3
     ],
     "touch": {
      "at2mm": {
@@ -6668,7 +7148,7 @@
     "scoot_max_hood_force": 35.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 234.2,
+    "walk_mm": 237.5,
     "walked": true
    },
    {
@@ -6686,6 +7166,11 @@
      -7.9,
      -5.5,
      62.0
+    ],
+    "after_turn": [
+     208.6,
+     -13.4,
+     1.1
     ],
     "touch": {
      "at2mm": {
@@ -6754,6 +7239,11 @@
      2.7,
      61.4
     ],
+    "after_turn": [
+     233.7,
+     13.3,
+     6.3
+    ],
     "touch": {
      "at2mm": {
       "y": 0.72,
@@ -6802,7 +7292,7 @@
     "scoot_max_hood_force": 24.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 254.9,
+    "walk_mm": 254.4,
     "walked": true
    },
    {
@@ -6820,6 +7310,11 @@
      3.0,
      7.1,
      61.2
+    ],
+    "after_turn": [
+     238.9,
+     11.9,
+     9.5
     ],
     "touch": {
      "at2mm": {
@@ -6869,7 +7364,7 @@
     "scoot_max_hood_force": 37.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 251.0,
+    "walk_mm": 250.5,
     "walked": true
    },
    {
@@ -6887,6 +7382,11 @@
      4.7,
      4.5,
      61.2
+    ],
+    "after_turn": [
+     236.0,
+     10.0,
+     7.9
     ],
     "touch": {
      "at2mm": {
@@ -6936,7 +7436,7 @@
     "scoot_max_hood_force": 12.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.6,
+    "walk_mm": 240.9,
     "walked": true
    },
    {
@@ -6954,6 +7454,11 @@
      7.2,
      7.0,
      61.2
+    ],
+    "after_turn": [
+     236.9,
+     16.1,
+     10.1
     ],
     "touch": {
      "at2mm": {
@@ -7003,7 +7508,7 @@
     "scoot_max_hood_force": 30.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 253.5,
+    "walk_mm": 262.8,
     "walked": true
    },
    {
@@ -7021,6 +7526,11 @@
      -16.8,
      -0.8,
      62.1
+    ],
+    "after_turn": [
+     206.1,
+     -17.8,
+     5.2
     ],
     "touch": {
      "at2mm": {
@@ -7062,15 +7572,15 @@
     ],
     "flex_docked_lift_mm": 7.73,
     "flex_docked_y_mm": -6.45,
-    "out_mm": 70.2,
+    "out_mm": 71.1,
     "release_s": 1.32,
-    "scoot_s": 2.3,
+    "scoot_s": 2.32,
     "scoot_max_yaw": 2.3,
     "scoot_max_tilt": 5.0,
     "scoot_max_hood_force": 31.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.4,
+    "walk_mm": 239.8,
     "walked": true
    },
    {
@@ -7079,9 +7589,9 @@
     "docked": true,
     "usb_drops": 0,
     "err": [
-     -0.03,
+     -0.01,
      -0.28,
-     -0.29
+     -0.27
     ],
     "after_sit": [
      145.2,
@@ -7089,18 +7599,23 @@
      -1.1,
      62.1
     ],
+    "after_turn": [
+     210.6,
+     -18.2,
+     4.9
+    ],
     "touch": {
      "at2mm": {
-      "y": -0.92,
-      "z": 0.1,
-      "tilt": 1.56,
-      "roll": -0.05
+      "y": -0.98,
+      "z": 0.16,
+      "tilt": 1.53,
+      "roll": 0.01
      },
      "touch": {
-      "y": -0.26,
-      "z": -0.33,
-      "tilt": 1.33,
-      "roll": 0.14
+      "y": -0.28,
+      "z": -0.26,
+      "tilt": 1.24,
+      "roll": 0.18
      }
     },
     "start": [
@@ -7114,30 +7629,30 @@
      0.367
     ],
     "hood_start_y": 0.0,
-    "dock_hood_max_y": 7.5,
+    "dock_hood_max_y": 7.6,
     "dock_stop_contacts": 0,
     "dock_board_contacts": 0,
-    "hood_max_y": 7.5,
+    "hood_max_y": 7.6,
     "stop_contacts": 0,
     "board_contacts": 0,
     "hanger_clearance_mm": null,
-    "hood_max_lift_mm": 14.0,
+    "hood_max_lift_mm": 13.9,
     "bar_edge_clearance_mm": null,
     "flex_x_range_mm": [
-     -0.44,
-     0.59
+     -0.4,
+     0.5
     ],
-    "flex_docked_lift_mm": 8.91,
-    "flex_docked_y_mm": -0.27,
+    "flex_docked_lift_mm": 8.65,
+    "flex_docked_y_mm": -0.09,
     "out_mm": 70.4,
-    "release_s": 1.08,
-    "scoot_s": 2.08,
-    "scoot_max_yaw": 2.8,
-    "scoot_max_tilt": 4.7,
-    "scoot_max_hood_force": 9.8,
+    "release_s": 1.06,
+    "scoot_s": 2.04,
+    "scoot_max_yaw": 2.1,
+    "scoot_max_tilt": 3.9,
+    "scoot_max_hood_force": 10.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.2,
+    "walk_mm": 242.1,
     "walked": true
    },
    {
@@ -7155,6 +7670,11 @@
      4.5,
      3.1,
      61.3
+    ],
+    "after_turn": [
+     235.5,
+     8.1,
+     6.4
     ],
     "touch": {
      "at2mm": {
@@ -7204,7 +7724,7 @@
     "scoot_max_hood_force": 19.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 250.0,
+    "walk_mm": 250.3,
     "walked": true
    },
    {
@@ -7222,6 +7742,11 @@
      6.2,
      5.0,
      61.3
+    ],
+    "after_turn": [
+     234.1,
+     13.2,
+     8.2
     ],
     "touch": {
      "at2mm": {
@@ -7271,7 +7796,7 @@
     "scoot_max_hood_force": 30.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 252.3,
+    "walk_mm": 246.9,
     "walked": true
    },
    {
@@ -7289,6 +7814,11 @@
      -1.5,
      -5.0,
      62.1
+    ],
+    "after_turn": [
+     210.2,
+     -6.9,
+     1.9
     ],
     "touch": {
      "at2mm": {
@@ -7338,7 +7868,7 @@
     "scoot_max_hood_force": 36.4,
     "stood": true,
     "stand_max_hood_force": 1.4,
-    "walk_mm": 256.6,
+    "walk_mm": 258.8,
     "walked": true
    },
    {
@@ -7356,6 +7886,11 @@
      6.7,
      4.1,
      61.2
+    ],
+    "after_turn": [
+     234.7,
+     11.5,
+     7.5
     ],
     "touch": {
      "at2mm": {
@@ -7405,7 +7940,7 @@
     "scoot_max_hood_force": 15.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.8,
+    "walk_mm": 247.6,
     "walked": true
    },
    {
@@ -7423,6 +7958,11 @@
      4.8,
      5.1,
      61.4
+    ],
+    "after_turn": [
+     233.0,
+     11.5,
+     8.7
     ],
     "touch": {
      "at2mm": {
@@ -7464,7 +8004,7 @@
     ],
     "flex_docked_lift_mm": 8.29,
     "flex_docked_y_mm": -1.71,
-    "out_mm": 71.1,
+    "out_mm": 70.8,
     "release_s": 1.32,
     "scoot_s": 2.26,
     "scoot_max_yaw": 3.4,
@@ -7472,7 +8012,7 @@
     "scoot_max_hood_force": 21.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.4,
+    "walk_mm": 238.4,
     "walked": true
    },
    {
@@ -7490,6 +8030,11 @@
      -1.3,
      3.3,
      61.5
+    ],
+    "after_turn": [
+     230.9,
+     2.8,
+     6.4
     ],
     "touch": {
      "at2mm": {
@@ -7539,7 +8084,7 @@
     "scoot_max_hood_force": 23.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 263.8,
+    "walk_mm": 263.5,
     "walked": true
    },
    {
@@ -7557,6 +8102,11 @@
      15.9,
      3.7,
      61.3
+    ],
+    "after_turn": [
+     235.3,
+     20.7,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -7606,7 +8156,7 @@
     "scoot_max_hood_force": 28.8,
     "stood": false,
     "stand_max_hood_force": 11.9,
-    "walk_mm": 307.0,
+    "walk_mm": 301.3,
     "walked": true
    },
    {
@@ -7624,6 +8174,11 @@
      13.9,
      2.0,
      61.3
+    ],
+    "after_turn": [
+     233.8,
+     16.7,
+     5.7
     ],
     "touch": {
      "at2mm": {
@@ -7673,7 +8228,7 @@
     "scoot_max_hood_force": 16.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.0,
+    "walk_mm": 241.4,
     "walked": true
    },
    {
@@ -7691,6 +8246,11 @@
      4.9,
      5.8,
      61.2
+    ],
+    "after_turn": [
+     234.5,
+     12.2,
+     8.1
     ],
     "touch": {
      "at2mm": {
@@ -7740,7 +8300,7 @@
     "scoot_max_hood_force": 10.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 255.7,
+    "walk_mm": 256.5,
     "walked": true
    },
    {
@@ -7758,6 +8318,11 @@
      -14.3,
      -2.9,
      62.1
+    ],
+    "after_turn": [
+     206.6,
+     -17.1,
+     4.2
     ],
     "touch": {
      "at2mm": {
@@ -7807,7 +8372,7 @@
     "scoot_max_hood_force": 17.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 250.1,
+    "walk_mm": 253.6,
     "walked": true
    },
    {
@@ -7825,6 +8390,11 @@
      -11.8,
      -2.6,
      62.1
+    ],
+    "after_turn": [
+     207.8,
+     -13.9,
+     3.1
     ],
     "touch": {
      "at2mm": {
@@ -7874,7 +8444,7 @@
     "scoot_max_hood_force": 12.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.7,
+    "walk_mm": 243.2,
     "walked": true
    },
    {
@@ -7892,6 +8462,11 @@
      -9.6,
      7.2,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     0.1,
+     10.6
     ],
     "touch": {
      "at2mm": {
@@ -7941,7 +8516,7 @@
     "scoot_max_hood_force": 11.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.1,
+    "walk_mm": 242.3,
     "walked": true
    },
    {
@@ -7959,6 +8534,11 @@
      13.7,
      8.2,
      61.2
+    ],
+    "after_turn": [
+     236.0,
+     24.6,
+     11.2
     ],
     "touch": {
      "at2mm": {
@@ -8008,7 +8588,7 @@
     "scoot_max_hood_force": 18.1,
     "stood": true,
     "stand_max_hood_force": 6.3,
-    "walk_mm": 271.3,
+    "walk_mm": 271.0,
     "walked": true
    },
    {
@@ -8026,6 +8606,11 @@
      13.4,
      3.0,
      61.4
+    ],
+    "after_turn": [
+     233.4,
+     17.5,
+     6.9
     ],
     "touch": {
      "at2mm": {
@@ -8075,7 +8660,7 @@
     "scoot_max_hood_force": 37.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.4,
+    "walk_mm": 242.7,
     "walked": true
    },
    {
@@ -8093,6 +8678,11 @@
      0.1,
      5.0,
      61.2
+    ],
+    "after_turn": [
+     236.9,
+     6.1,
+     8.3
     ],
     "touch": {
      "at2mm": {
@@ -8142,7 +8732,7 @@
     "scoot_max_hood_force": 23.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.6,
+    "walk_mm": 246.8,
     "walked": true
    },
    {
@@ -8160,6 +8750,11 @@
      7.6,
      4.4,
      61.3
+    ],
+    "after_turn": [
+     235.1,
+     13.3,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -8209,7 +8804,7 @@
     "scoot_max_hood_force": 18.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.5,
+    "walk_mm": 240.9,
     "walked": true
    },
    {
@@ -8227,6 +8822,11 @@
      -3.7,
      -1.9,
      62.1
+    ],
+    "after_turn": [
+     207.1,
+     -5.4,
+     5.0
     ],
     "touch": {
      "at2mm": {
@@ -8276,7 +8876,7 @@
     "scoot_max_hood_force": 21.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 259.1,
+    "walk_mm": 260.8,
     "walked": true
    },
    {
@@ -8294,6 +8894,11 @@
      -23.0,
      -3.1,
      62.0
+    ],
+    "after_turn": [
+     206.5,
+     -26.4,
+     3.3
     ],
     "touch": {
      "at2mm": {
@@ -8343,7 +8948,7 @@
     "scoot_max_hood_force": 33.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.6,
+    "walk_mm": 242.4,
     "walked": true
    },
    {
@@ -8361,6 +8966,11 @@
      -1.7,
      3.3,
      61.3
+    ],
+    "after_turn": [
+     232.6,
+     1.9,
+     7.1
     ],
     "touch": {
      "at2mm": {
@@ -8410,7 +9020,7 @@
     "scoot_max_hood_force": 10.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 247.7,
+    "walk_mm": 241.4,
     "walked": true
    },
    {
@@ -8428,6 +9038,11 @@
      6.8,
      5.1,
      61.3
+    ],
+    "after_turn": [
+     233.0,
+     13.1,
+     7.8
     ],
     "touch": {
      "at2mm": {
@@ -8477,7 +9092,7 @@
     "scoot_max_hood_force": 14.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 238.0,
+    "walk_mm": 238.1,
     "walked": true
    },
    {
@@ -8495,6 +9110,11 @@
      10.5,
      6.3,
      61.1
+    ],
+    "after_turn": [
+     239.0,
+     18.5,
+     8.5
     ],
     "touch": {
      "at2mm": {
@@ -8563,6 +9183,11 @@
      4.1,
      61.2
     ],
+    "after_turn": [
+     234.8,
+     6.8,
+     7.1
+    ],
     "touch": {
      "at2mm": {
       "y": 0.12,
@@ -8611,7 +9236,7 @@
     "scoot_max_hood_force": 17.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 272.4,
+    "walk_mm": 272.5,
     "walked": true
    },
    {
@@ -8629,6 +9254,11 @@
      5.5,
      3.5,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     9.9,
+     6.0
     ],
     "touch": {
      "at2mm": {
@@ -8678,7 +9308,7 @@
     "scoot_max_hood_force": 26.5,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.8,
+    "walk_mm": 251.2,
     "walked": true
    },
    {
@@ -8696,6 +9326,11 @@
      -1.6,
      4.5,
      61.2
+    ],
+    "after_turn": [
+     236.7,
+     4.2,
+     7.7
     ],
     "touch": {
      "at2mm": {
@@ -8745,7 +9380,7 @@
     "scoot_max_hood_force": 16.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.4,
+    "walk_mm": 245.1,
     "walked": true
    },
    {
@@ -8763,6 +9398,11 @@
      11.1,
      5.5,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     18.4,
+     8.0
     ],
     "touch": {
      "at2mm": {
@@ -8812,7 +9452,7 @@
     "scoot_max_hood_force": 19.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 250.9,
+    "walk_mm": 256.5,
     "walked": true
    },
    {
@@ -8830,6 +9470,11 @@
      1.1,
      6.5,
      61.2
+    ],
+    "after_turn": [
+     238.4,
+     9.2,
+     9.9
     ],
     "touch": {
      "at2mm": {
@@ -8898,6 +9543,11 @@
      4.9,
      61.2
     ],
+    "after_turn": [
+     236.4,
+     25.7,
+     7.3
+    ],
     "touch": {
      "at2mm": {
       "y": 0.77,
@@ -8946,7 +9596,7 @@
     "scoot_max_hood_force": 10.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 247.9,
+    "walk_mm": 247.6,
     "walked": true
    },
    {
@@ -8964,6 +9614,11 @@
      8.9,
      5.5,
      61.2
+    ],
+    "after_turn": [
+     235.5,
+     16.2,
+     8.2
     ],
     "touch": {
      "at2mm": {
@@ -9013,7 +9668,7 @@
     "scoot_max_hood_force": 12.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.4,
+    "walk_mm": 242.8,
     "walked": true
    },
    {
@@ -9031,6 +9686,11 @@
      10.2,
      3.9,
      61.1
+    ],
+    "after_turn": [
+     238.5,
+     15.2,
+     7.3
     ],
     "touch": {
      "at2mm": {
@@ -9079,8 +9739,8 @@
     "scoot_max_tilt": 6.0,
     "scoot_max_hood_force": 17.3,
     "stood": true,
-    "stand_max_hood_force": 0.0,
-    "walk_mm": 247.6,
+    "stand_max_hood_force": 0.1,
+    "walk_mm": 257.3,
     "walked": true
    },
    {
@@ -9098,6 +9758,11 @@
      -23.7,
      -5.4,
      62.0
+    ],
+    "after_turn": [
+     210.8,
+     -29.3,
+     2.3
     ],
     "touch": {
      "at2mm": {
@@ -9147,7 +9812,7 @@
     "scoot_max_hood_force": 52.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 250.3,
+    "walk_mm": 243.5,
     "walked": true
    },
    {
@@ -9165,6 +9830,11 @@
      -10.2,
      6.1,
      61.4
+    ],
+    "after_turn": [
+     232.0,
+     -2.5,
+     8.8
     ],
     "touch": {
      "at2mm": {
@@ -9214,7 +9884,7 @@
     "scoot_max_hood_force": 18.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 246.4,
+    "walk_mm": 246.3,
     "walked": true
    },
    {
@@ -9232,6 +9902,11 @@
      11.2,
      5.5,
      61.2
+    ],
+    "after_turn": [
+     238.3,
+     18.4,
+     8.5
     ],
     "touch": {
      "at2mm": {
@@ -9281,7 +9956,7 @@
     "scoot_max_hood_force": 10.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 252.4,
+    "walk_mm": 254.1,
     "walked": true
    },
    {
@@ -9299,6 +9974,11 @@
      16.8,
      4.1,
      61.2
+    ],
+    "after_turn": [
+     234.9,
+     22.0,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -9348,7 +10028,7 @@
     "scoot_max_hood_force": 8.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 238.2,
+    "walk_mm": 238.1,
     "walked": true
    },
    {
@@ -9366,6 +10046,11 @@
      14.8,
      3.5,
      61.3
+    ],
+    "after_turn": [
+     234.1,
+     19.0,
+     6.9
     ],
     "touch": {
      "at2mm": {
@@ -9415,7 +10100,7 @@
     "scoot_max_hood_force": 22.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 257.4,
+    "walk_mm": 259.0,
     "walked": true
    },
    {
@@ -9433,6 +10118,11 @@
      2.9,
      5.6,
      61.2
+    ],
+    "after_turn": [
+     239.5,
+     10.3,
+     9.0
     ],
     "touch": {
      "at2mm": {
@@ -9482,7 +10172,7 @@
     "scoot_max_hood_force": 10.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 254.0,
+    "walk_mm": 255.2,
     "walked": true
    },
    {
@@ -9500,6 +10190,11 @@
      20.1,
      5.3,
      61.2
+    ],
+    "after_turn": [
+     237.9,
+     26.9,
+     8.1
     ],
     "touch": {
      "at2mm": {
@@ -9549,7 +10244,7 @@
     "scoot_max_hood_force": 26.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 232.9,
+    "walk_mm": 240.0,
     "walked": true
    },
    {
@@ -9567,6 +10262,11 @@
      12.8,
      2.6,
      61.4
+    ],
+    "after_turn": [
+     232.2,
+     15.6,
+     6.7
     ],
     "touch": {
      "at2mm": {
@@ -9616,7 +10316,7 @@
     "scoot_max_hood_force": 25.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.0,
+    "walk_mm": 249.0,
     "walked": true
    },
    {
@@ -9634,6 +10334,11 @@
      6.6,
      1.9,
      61.3
+    ],
+    "after_turn": [
+     233.2,
+     8.9,
+     6.1
     ],
     "touch": {
      "at2mm": {
@@ -9675,7 +10380,7 @@
     ],
     "flex_docked_lift_mm": 8.84,
     "flex_docked_y_mm": 7.43,
-    "out_mm": 70.7,
+    "out_mm": 70.8,
     "release_s": 1.04,
     "scoot_s": 1.92,
     "scoot_max_yaw": 2.8,
@@ -9683,7 +10388,7 @@
     "scoot_max_hood_force": 16.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.8,
+    "walk_mm": 243.8,
     "walked": true
    },
    {
@@ -9701,6 +10406,11 @@
      -17.0,
      -5.2,
      62.1
+    ],
+    "after_turn": [
+     207.1,
+     -22.4,
+     2.9
     ],
     "touch": {
      "at2mm": {
@@ -9750,7 +10460,7 @@
     "scoot_max_hood_force": 20.5,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 255.8,
+    "walk_mm": 253.8,
     "walked": true
    },
    {
@@ -9768,6 +10478,11 @@
      -4.6,
      5.9,
      61.3
+    ],
+    "after_turn": [
+     234.6,
+     2.9,
+     8.6
     ],
     "touch": {
      "at2mm": {
@@ -9817,7 +10532,7 @@
     "scoot_max_hood_force": 22.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.3,
+    "walk_mm": 247.5,
     "walked": true
    },
    {
@@ -9835,6 +10550,11 @@
      2.7,
      3.5,
      61.3
+    ],
+    "after_turn": [
+     232.9,
+     6.9,
+     7.0
     ],
     "touch": {
      "at2mm": {
@@ -9884,7 +10604,7 @@
     "scoot_max_hood_force": 30.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.4,
+    "walk_mm": 242.8,
     "walked": true
    },
    {
@@ -9902,6 +10622,11 @@
      -11.8,
      -4.2,
      62.0
+    ],
+    "after_turn": [
+     207.6,
+     -15.9,
+     2.7
     ],
     "touch": {
      "at2mm": {
@@ -9943,7 +10668,7 @@
     ],
     "flex_docked_lift_mm": 7.64,
     "flex_docked_y_mm": -3.77,
-    "out_mm": 70.7,
+    "out_mm": 70.8,
     "release_s": 1.36,
     "scoot_s": 2.34,
     "scoot_max_yaw": 2.2,
@@ -9951,7 +10676,7 @@
     "scoot_max_hood_force": 16.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.2,
+    "walk_mm": 242.7,
     "walked": true
    },
    {
@@ -9969,6 +10694,11 @@
      -4.3,
      -5.0,
      62.1
+    ],
+    "after_turn": [
+     207.4,
+     -9.8,
+     2.4
     ],
     "touch": {
      "at2mm": {
@@ -10018,7 +10748,7 @@
     "scoot_max_hood_force": 7.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 239.2,
+    "walk_mm": 237.5,
     "walked": true
    },
    {
@@ -10036,6 +10766,11 @@
      7.7,
      3.8,
      61.2
+    ],
+    "after_turn": [
+     237.4,
+     12.7,
+     7.1
     ],
     "touch": {
      "at2mm": {
@@ -10085,7 +10820,7 @@
     "scoot_max_hood_force": 11.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.2,
+    "walk_mm": 239.3,
     "walked": true
    },
    {
@@ -10103,6 +10838,11 @@
      1.2,
      4.1,
      61.2
+    ],
+    "after_turn": [
+     235.0,
+     6.3,
+     7.8
     ],
     "touch": {
      "at2mm": {
@@ -10152,7 +10892,7 @@
     "scoot_max_hood_force": 13.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 253.8,
+    "walk_mm": 254.0,
     "walked": true
    },
    {
@@ -10170,6 +10910,11 @@
      9.1,
      6.8,
      61.2
+    ],
+    "after_turn": [
+     236.3,
+     17.4,
+     9.8
     ],
     "touch": {
      "at2mm": {
@@ -10219,7 +10964,7 @@
     "scoot_max_hood_force": 33.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 250.8,
+    "walk_mm": 250.9,
     "walked": true
    },
    {
@@ -10237,6 +10982,11 @@
      3.4,
      4.8,
      61.4
+    ],
+    "after_turn": [
+     232.3,
+     9.8,
+     7.6
     ],
     "touch": {
      "at2mm": {
@@ -10286,7 +11036,7 @@
     "scoot_max_hood_force": 26.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 247.2,
+    "walk_mm": 241.7,
     "walked": true
    },
    {
@@ -10304,6 +11054,11 @@
      -24.9,
      -3.0,
      62.1
+    ],
+    "after_turn": [
+     210.4,
+     -28.2,
+     4.3
     ],
     "touch": {
      "at2mm": {
@@ -10353,7 +11108,7 @@
     "scoot_max_hood_force": 18.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 238.5,
+    "walk_mm": 240.8,
     "walked": true
    },
    {
@@ -10371,6 +11126,11 @@
      -4.5,
      -4.3,
      62.0
+    ],
+    "after_turn": [
+     207.5,
+     -8.1,
+     1.8
     ],
     "touch": {
      "at2mm": {
@@ -10412,7 +11172,7 @@
     ],
     "flex_docked_lift_mm": 8.37,
     "flex_docked_y_mm": -1.35,
-    "out_mm": 70.0,
+    "out_mm": 70.2,
     "release_s": 1.36,
     "scoot_s": 2.26,
     "scoot_max_yaw": 2.1,
@@ -10420,7 +11180,7 @@
     "scoot_max_hood_force": 11.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.0,
+    "walk_mm": 242.3,
     "walked": true
    },
    {
@@ -10438,6 +11198,11 @@
      -27.4,
      -3.2,
      62.0
+    ],
+    "after_turn": [
+     208.8,
+     -30.3,
+     4.6
     ],
     "touch": {
      "at2mm": {
@@ -10487,7 +11252,7 @@
     "scoot_max_hood_force": 21.6,
     "stood": true,
     "stand_max_hood_force": 2.3,
-    "walk_mm": 264.8,
+    "walk_mm": 264.6,
     "walked": true
    },
    {
@@ -10505,6 +11270,11 @@
      -5.3,
      4.1,
      61.6
+    ],
+    "after_turn": [
+     229.4,
+     -1.5,
+     6.8
     ],
     "touch": {
      "at2mm": {
@@ -10546,7 +11316,7 @@
     ],
     "flex_docked_lift_mm": 8.51,
     "flex_docked_y_mm": 3.23,
-    "out_mm": 70.8,
+    "out_mm": 71.0,
     "release_s": 1.04,
     "scoot_s": 2.04,
     "scoot_max_yaw": 2.4,
@@ -10554,7 +11324,7 @@
     "scoot_max_hood_force": 9.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.7,
+    "walk_mm": 251.7,
     "walked": true
    },
    {
@@ -10572,6 +11342,11 @@
      -0.3,
      -2.2,
      62.0
+    ],
+    "after_turn": [
+     207.5,
+     -1.2,
+     4.1
     ],
     "touch": {
      "at2mm": {
@@ -10621,7 +11396,7 @@
     "scoot_max_hood_force": 12.8,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 241.1,
+    "walk_mm": 241.6,
     "walked": true
    },
    {
@@ -10639,6 +11414,11 @@
      7.0,
      7.6,
      61.1
+    ],
+    "after_turn": [
+     240.0,
+     16.8,
+     10.1
     ],
     "touch": {
      "at2mm": {
@@ -10707,6 +11487,11 @@
      -5.4,
      62.1
     ],
+    "after_turn": [
+     213.8,
+     -19.8,
+     2.1
+    ],
     "touch": {
      "at2mm": {
       "y": 0.19,
@@ -10755,7 +11540,7 @@
     "scoot_max_hood_force": 17.2,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 254.0,
+    "walk_mm": 252.3,
     "walked": true
    },
    {
@@ -10773,6 +11558,11 @@
      2.9,
      -4.2,
      62.1
+    ],
+    "after_turn": [
+     208.7,
+     -0.7,
+     2.4
     ],
     "touch": {
      "at2mm": {
@@ -10822,7 +11612,7 @@
     "scoot_max_hood_force": 14.0,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 248.8,
+    "walk_mm": 247.8,
     "walked": true
    },
    {
@@ -10840,6 +11630,11 @@
      -4.4,
      6.6,
      61.4
+    ],
+    "after_turn": [
+     233.7,
+     4.5,
+     9.6
     ],
     "touch": {
      "at2mm": {
@@ -10889,7 +11684,7 @@
     "scoot_max_hood_force": 10.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.5,
+    "walk_mm": 243.5,
     "walked": true
    },
    {
@@ -10907,6 +11702,11 @@
      4.9,
      6.5,
      61.2
+    ],
+    "after_turn": [
+     237.1,
+     13.9,
+     8.9
     ],
     "touch": {
      "at2mm": {
@@ -10975,6 +11775,11 @@
      7.4,
      61.4
     ],
+    "after_turn": [
+     232.6,
+     9.0,
+     10.2
+    ],
     "touch": {
      "at2mm": {
       "y": -0.28,
@@ -11023,7 +11828,7 @@
     "scoot_max_hood_force": 8.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 257.3,
+    "walk_mm": 251.5,
     "walked": true
    },
    {
@@ -11041,6 +11846,11 @@
      15.5,
      -0.4,
      61.2
+    ],
+    "after_turn": [
+     236.6,
+     15.1,
+     3.3
     ],
     "touch": {
      "at2mm": {
@@ -11090,7 +11900,7 @@
     "scoot_max_hood_force": 12.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 249.4,
+    "walk_mm": 251.3,
     "walked": true
    },
    {
@@ -11108,6 +11918,11 @@
      2.6,
      6.3,
      61.3
+    ],
+    "after_turn": [
+     233.0,
+     10.9,
+     9.0
     ],
     "touch": {
      "at2mm": {
@@ -11157,7 +11972,7 @@
     "scoot_max_hood_force": 18.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 239.8,
+    "walk_mm": 241.2,
     "walked": true
    },
    {
@@ -11175,6 +11990,11 @@
      5.0,
      3.7,
      61.3
+    ],
+    "after_turn": [
+     235.2,
+     9.9,
+     6.9
     ],
     "touch": {
      "at2mm": {
@@ -11224,7 +12044,7 @@
     "scoot_max_hood_force": 20.6,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 243.3,
+    "walk_mm": 246.9,
     "walked": true
    },
    {
@@ -11242,6 +12062,11 @@
      -10.2,
      -5.8,
      62.1
+    ],
+    "after_turn": [
+     210.3,
+     -16.6,
+     1.7
     ],
     "touch": {
      "at2mm": {
@@ -11291,7 +12116,7 @@
     "scoot_max_hood_force": 16.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 257.8,
+    "walk_mm": 258.3,
     "walked": true
    },
    {
@@ -11309,6 +12134,11 @@
      -5.4,
      6.6,
      61.2
+    ],
+    "after_turn": [
+     237.2,
+     3.6,
+     9.2
     ],
     "touch": {
      "at2mm": {
@@ -11358,7 +12188,7 @@
     "scoot_max_hood_force": 9.6,
     "stood": true,
     "stand_max_hood_force": 2.5,
-    "walk_mm": 247.8,
+    "walk_mm": 251.5,
     "walked": true
    },
    {
@@ -11376,6 +12206,11 @@
      0.9,
      5.7,
      61.4
+    ],
+    "after_turn": [
+     233.9,
+     8.5,
+     8.5
     ],
     "touch": {
      "at2mm": {
@@ -11425,7 +12260,7 @@
     "scoot_max_hood_force": 11.7,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 238.5,
+    "walk_mm": 239.1,
     "walked": true
    },
    {
@@ -11443,6 +12278,11 @@
      -13.4,
      -3.3,
      62.1
+    ],
+    "after_turn": [
+     206.1,
+     -17.1,
+     4.0
     ],
     "touch": {
      "at2mm": {
@@ -11492,7 +12332,7 @@
     "scoot_max_hood_force": 13.4,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.9,
+    "walk_mm": 244.4,
     "walked": true
    },
    {
@@ -11510,6 +12350,11 @@
      10.9,
      3.7,
      61.2
+    ],
+    "after_turn": [
+     236.8,
+     15.7,
+     6.6
     ],
     "touch": {
      "at2mm": {
@@ -11559,7 +12404,7 @@
     "scoot_max_hood_force": 10.9,
     "stood": true,
     "stand_max_hood_force": 1.8,
-    "walk_mm": 252.9,
+    "walk_mm": 250.6,
     "walked": true
    },
    {
@@ -11577,6 +12422,11 @@
      21.4,
      2.3,
      61.0
+    ],
+    "after_turn": [
+     239.8,
+     24.0,
+     6.4
     ],
     "touch": {
      "at2mm": {
@@ -11618,15 +12468,15 @@
     ],
     "flex_docked_lift_mm": 7.48,
     "flex_docked_y_mm": -0.71,
-    "out_mm": 70.2,
+    "out_mm": 71.2,
     "release_s": 1.3,
     "scoot_s": 2.2,
     "scoot_max_yaw": 2.2,
     "scoot_max_tilt": 4.5,
-    "scoot_max_hood_force": 21.0,
+    "scoot_max_hood_force": 20.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 249.8,
+    "walk_mm": 239.1,
     "walked": true
    },
    {
@@ -11644,6 +12494,11 @@
      -5.4,
      -5.5,
      62.1
+    ],
+    "after_turn": [
+     207.7,
+     -11.3,
+     2.2
     ],
     "touch": {
      "at2mm": {
@@ -11693,7 +12548,7 @@
     "scoot_max_hood_force": 182.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 251.6,
+    "walk_mm": 252.4,
     "walked": true
    },
    {
@@ -11711,6 +12566,11 @@
      -7.2,
      -2.2,
      62.1
+    ],
+    "after_turn": [
+     207.6,
+     -8.5,
+     3.5
     ],
     "touch": {
      "at2mm": {
@@ -11760,7 +12620,7 @@
     "scoot_max_hood_force": 48.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 242.6,
+    "walk_mm": 243.1,
     "walked": true
    },
    {
@@ -11778,6 +12638,11 @@
      14.9,
      4.0,
      61.3
+    ],
+    "after_turn": [
+     235.4,
+     20.0,
+     8.1
     ],
     "touch": {
      "at2mm": {
@@ -11827,7 +12692,7 @@
     "scoot_max_hood_force": 10.8,
     "stood": true,
     "stand_max_hood_force": 7.3,
-    "walk_mm": 261.4,
+    "walk_mm": 261.8,
     "walked": true
    },
    {
@@ -11845,6 +12710,11 @@
      14.2,
      2.6,
      61.1
+    ],
+    "after_turn": [
+     237.1,
+     17.7,
+     6.3
     ],
     "touch": {
      "at2mm": {
@@ -11894,7 +12764,7 @@
     "scoot_max_hood_force": 33.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.9,
+    "walk_mm": 240.9,
     "walked": true
    },
    {
@@ -11912,6 +12782,11 @@
      8.8,
      5.3,
      61.6
+    ],
+    "after_turn": [
+     228.3,
+     14.3,
+     7.4
     ],
     "touch": {
      "at2mm": {
@@ -11961,7 +12836,7 @@
     "scoot_max_hood_force": 26.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 244.0,
+    "walk_mm": 248.0,
     "walked": true
    },
    {
@@ -11979,6 +12854,11 @@
      15.7,
      5.3,
      61.2
+    ],
+    "after_turn": [
+     235.7,
+     21.5,
+     8.0
     ],
     "touch": {
      "at2mm": {
@@ -12028,7 +12908,7 @@
     "scoot_max_hood_force": 15.9,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 240.3,
+    "walk_mm": 239.7,
     "walked": true
    },
    {
@@ -12046,6 +12926,11 @@
      -10.6,
      -6.9,
      62.1
+    ],
+    "after_turn": [
+     209.0,
+     -17.3,
+     1.5
     ],
     "touch": {
      "at2mm": {
@@ -12095,7 +12980,7 @@
     "scoot_max_hood_force": 36.3,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 245.3,
+    "walk_mm": 250.2,
     "walked": true
    },
    {
@@ -12113,6 +12998,11 @@
      4.1,
      3.2,
      61.3
+    ],
+    "after_turn": [
+     233.1,
+     8.4,
+     6.8
     ],
     "touch": {
      "at2mm": {
@@ -12162,7 +13052,7 @@
     "scoot_max_hood_force": 10.1,
     "stood": true,
     "stand_max_hood_force": 0.0,
-    "walk_mm": 239.9,
+    "walk_mm": 242.6,
     "walked": true
    },
    {
@@ -12180,6 +13070,11 @@
      -19.0,
      -2.8,
      62.0
+    ],
+    "after_turn": [
+     207.4,
+     -21.2,
+     4.3
     ],
     "touch": {
      "at2mm": {
@@ -12229,7 +13124,7 @@
     "scoot_max_hood_force": 21.8,
     "stood": true,
     "stand_max_hood_force": 5.9,
-    "walk_mm": 261.7,
+    "walk_mm": 256.1,
     "walked": true
    },
    {
@@ -12247,6 +13142,11 @@
      2.9,
      5.2,
      61.2
+    ],
+    "after_turn": [
+     236.4,
+     9.1,
+     8.7
     ],
     "touch": {
      "at2mm": {
@@ -12296,7 +13196,7 @@
     "scoot_max_hood_force": 18.4,
     "stood": true,
     "stand_max_hood_force": 1.5,
-    "walk_mm": 265.1,
+    "walk_mm": 263.3,
     "walked": true
    }
   ]

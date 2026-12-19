@@ -21,6 +21,9 @@ _HW = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))
 for _p in ("microdock-v2/source", "microdock-v2/sim", "microdock/source", "microdock/sim"):
     if os.path.join(_HW, _p) not in sys.path: sys.path.append(os.path.join(_HW, _p))
 import numpy as np
+# The duck's model, from the RL repo's robot folder. velstand was trained with gear backlash in the joints
+# (robot_groundcontact_backlash.xml); without it, it barely steps for small commands.
+ROBOT_XML = os.environ.get("MICRODOCK_ROBOT_XML", "robot_groundcontact.xml")
 import seated
 import dock as dk
 _DOCK_BUILD = dk.build_scene           # today's scene builder (callers may patch dk.build_scene to dispatch here)
@@ -246,7 +249,7 @@ def build_scene(p, robot_dir, scene_path=None):
                        f'rgba="0.95 0.95 0.95 1" solreflimit="0.003 1"><site site="{name}_w"/><site site="{name}_h"/></spatial>')
     h = p.hood_home(); c = p.hood_com
     xml = f'''<mujoco model="microdock_swing">
-  <include file="robot_groundcontact.xml"/>
+  <include file="{ROBOT_XML}"/>
   <visual><headlight diffuse="0.5 0.5 0.5" ambient="0.38 0.38 0.38" specular="0.05 0.05 0.05"/><global offwidth="1280" offheight="720"/></visual>
   <asset>
     <texture type="2d" name="floor" builtin="checker" rgb1="0.80 0.78 0.74" rgb2="0.74 0.72 0.68" width="512" height="512"/>
